@@ -171,6 +171,15 @@ section{padding:clamp(56px,8vw,104px) 0}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn.ghost:hover{background:var(--gold-soft)}
 .btn svg{width:14px;height:14px}
+/* birthday */
+.bday{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;background:linear-gradient(120deg,#c2365b 0%,#7a3fe0 55%,#2b3a8f 100%);box-shadow:var(--shadow-lg);padding:18px 20px 18px}
+.bday::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 12% 20%,rgba(255,255,255,.55) 0 2px,transparent 3px),radial-gradient(circle at 80% 30%,rgba(231,184,90,.9) 0 2px,transparent 3px),radial-gradient(circle at 60% 80%,rgba(255,255,255,.5) 0 2px,transparent 3px),radial-gradient(circle at 30% 70%,rgba(231,184,90,.8) 0 1.5px,transparent 2.5px),radial-gradient(circle at 92% 75%,rgba(255,255,255,.6) 0 1.5px,transparent 2.5px);background-size:180px 120px;pointer-events:none;opacity:.8}
+.bday .tag{background:rgba(255,255,255,.18);color:#fff}
+.bday h4{font-family:var(--display);font-size:1.6rem;font-weight:800;margin:8px 0 8px;line-height:1.1}
+.bday ul{padding-left:18px;font-size:var(--t-sm);display:grid;gap:5px;color:#f1ecff;position:relative;z-index:1}
+.bday ul b{color:#fff}
+.ev.bd .pinno{background:linear-gradient(135deg,#c2365b,#7a3fe0)}
+.banner .bdchip{background:linear-gradient(120deg,#c2365b,#7a3fe0);border-color:transparent}
 /* suggested */
 .sg{padding:10px 4px 6px}
 .sg .tm{font-size:var(--t-xs);font-weight:700;color:var(--faint);letter-spacing:.04em}
@@ -416,11 +425,12 @@ const DAYS = [
    {t:"7:15 PM", type:"sp", title:"Star Wars: Rise of the Resistance", win:"7:15 – 8:15 PM", note:"About 10 minutes' walk. Scan by 7:45 at the latest; the full experience runs about 20 minutes.", p:"rotr", glyph:"star"},
    {t:"8:30 PM", type:"sug", title:"Sunset Blvd. holiday decor, then Skyliner home", p:"sunset"}
   ],
-  tips:["The app flags Tower of Terror, Toy Story Mania, Brown Derby and Rise as overlapping. The order above fits all four.","If Tower of Terror's line runs long, the 6:10 Toy Story Mania cutoff is your buffer, not dinner.","You're back here Tuesday, so save Slinky Dog for then."]},
+  tips:["The app flags Tower of Terror, Toy Story Mania, Brown Derby and Rise as overlapping. The order above fits all four.","If Tower of Terror's line runs long, the 6:10 Toy Story Mania cutoff is your buffer, not dinner.","You're back here Tuesday, so save Slinky Dog for then.","Tonight: grab Thomas's free birthday button at the Riviera front desk for tomorrow."]},
 
  {id:"mon", n:4, date:"Monday, December 21", short:"Mon 12/21", park:"EPCOT", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM · Extended Evening 9–11 PM", crowd:"Crowds 9/10", hot:true, img:"sse.jpg", imgAlt:"Spaceship Earth glowing at night", imgPos:"center 40%",
-  alert:"<b>Festival of the Holidays</b> is on, with Holiday Kitchens food booths around World Showcase. Riviera guests also get Extended Evening Hours until 11 PM.",
+  bday:true, alert:"<b>Happy 14th birthday, Thomas.</b> EPCOT's Festival of the Holidays is on, and Riviera guests get Extended Evening Hours until 11 PM, so the celebration can run late.",
   ev:[
+   {t:"All day", type:"bday", title:"Thomas turns 14 today", p:"riviera"},
    {t:"8:10 AM", type:"sug", title:"Skyliner: Riviera → EPCOT International Gateway", note:"Direct line, about 10 minutes. You enter between France and the UK.", p:"igSky"},
    {t:"8:30 AM", type:"sug", title:"Frozen Ever After (Early Entry)", note:"Not in your Lightning Lanes. About 10 minutes' walk to Norway.", p:"frozen"},
    {t:"9:25 AM", type:"ll", title:"Spaceship Earth", win:"9:25 – 10:25 AM", p:"sse", img:"sse.jpg"},
@@ -429,11 +439,11 @@ const DAYS = [
    {t:"1:00 PM", type:"sug", title:"Lunch · Holiday Kitchens around World Showcase", note:"Graze the festival booths on the walk to France.", p:"america"},
    {t:"2:35 PM", type:"ll", title:"Remy's Ratatouille Adventure", win:"2:35 – 3:35 PM", p:"remy", img:"remy.jpg"},
    {t:"3:45 PM", type:"sug", title:"Hot cocoa and a World Showcase stroll", note:"Every country is decorated for the holidays.", p:"america"},
-   {t:"5:10 PM", type:"sp", title:"Guardians of the Galaxy: Cosmic Rewind", win:"5:10 – 6:10 PM", note:"Holiday songs on board through Jan 6. Ride early in the window; Italy is about a 20-minute walk.", p:"gotg", glyph:"rocket"},
-   {t:"6:25 PM", type:"din", title:"Tutto Italia Ristorante", meal:"Dinner", loc:"Italy Pavilion, World Showcase", win:"6:25 PM", p:"tutto", url:DINE+"epcot/tutto-italia-ristorante/", img:"italy.jpg"},
+   {t:"5:10 PM", type:"sp", title:"Guardians of the Galaxy: Cosmic Rewind", win:"5:10 – 6:10 PM", note:"Thomas's birthday ride. Holiday songs on board through Jan 6. Ride early in the window; Italy is about a 20-minute walk.", p:"gotg", glyph:"rocket"},
+   {t:"6:25 PM", type:"din", title:"Tutto Italia Ristorante", meal:"Birthday dinner", loc:"Italy Pavilion, World Showcase", win:"6:25 PM", note:"Thomas's birthday dinner. Add a birthday note to the reservation in the app and mention it at check-in.", p:"tutto", url:DINE+"epcot/tutto-italia-ristorante/", img:"italy.jpg"},
    {t:"8:00 PM", type:"sug", title:"Extended Evening Hours (until 11 PM)", note:"Quieter lines on Soarin' and others. Confirm in the app, then Skyliner home from the International Gateway.", p:"igSky"}
   ],
-  tips:["The International Gateway puts Remy and France minutes away, but Spaceship Earth is a 20-minute walk. Plan for it.","Extended Evening Hours are the best time for a second Soarin'.","Holiday Kitchens booths make an easy lunch; pick two or three and share."]},
+  tips:["Birthday: pick up a free Happy Birthday button at the Riviera front desk Sunday night or EPCOT Guest Relations, and have him wear it all day.","The International Gateway puts Remy and France minutes away, but Spaceship Earth is a 20-minute walk. Plan for it.","Extended Evening Hours are the best time for a second Soarin'.","Holiday Kitchens booths make an easy lunch; pick two or three and share."]},
 
  {id:"tue", n:5, date:"Tuesday, December 22", short:"Tue 12/22", park:"Hollywood Studios", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM", crowd:"Crowds 9/10", hot:true, img:"slinky.jpg", imgAlt:"Slinky Dog Dash in Toy Story Land at sunset",
   alert:"<b>Morning-heavy day.</b> Three back-to-back Lightning Lanes before 1 PM leave the afternoon open for a resort break before a 6:50 PM dinner.",
@@ -464,7 +474,7 @@ const DAYS = [
 
 const COL = {ll:"var(--ll)", sp:"var(--sp)", din:"var(--din)"};
 const SOFT = {ll:"var(--ll-soft)", sp:"var(--sp-soft)", din:"var(--din-soft)"};
-const HEX = {ll:"#3457d5", sp:"#7a3fe0", din:"#c98a1c", sug:"#9aa0b3"};
+const HEX = {ll:"#3457d5", sp:"#7a3fe0", din:"#c98a1c", sug:"#9aa0b3", bday:"#c2365b"};
 const LABEL = {ll:"Confirmed · Lightning Lane Multi Pass", sp:"Confirmed · Lightning Lane Single Pass", din:"Confirmed · Dining reservation"};
 const I = {
   check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',
@@ -476,7 +486,7 @@ const I = {
   rocket:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.1 2.1 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></svg>',
   music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>'
 };
-const booked = e => e.type!=='sug';
+const booked = e => e.type!=='sug' && e.type!=='bday';
 
 // counts
 let nLL=0,nDin=0; DAYS.forEach(d=>d.ev.forEach(e=>{if(e.type==='ll'||e.type==='sp')nLL++; if(e.type==='din')nDin++;}));
@@ -488,7 +498,7 @@ const nav=document.getElementById('daynav'), cards=document.getElementById('dayc
 DAYS.forEach(d=>{
   nav.insertAdjacentHTML('beforeend',`<a href="#${d.id}">${d.short}</a>`);
   const rows=d.ev.filter(booked).map(e=>`<li style="--c:${COL[e.type]}"><span class="tm">${e.win.split(' – ')[0].replace(/ (AM|PM)$/,'')}<small style="font-weight:600;color:#aab3d4"> ${(e.win.match(/(AM|PM)/)||[''])[0]}</small></span><span class="nm">${e.title}<em>${e.type==='din'?e.meal+' reservation':'Lightning Lane · '+e.win}</em></span></li>`).join('');
-  cards.insertAdjacentHTML('beforeend',`<a class="dc" href="#${d.id}"><div class="dc-img"><img src="img/${d.img}" alt="" loading="lazy" style="object-position:${d.imgPos||'center'}"><div class="dc-head"><small>Day ${d.n} · ${d.short}</small><b>${d.park}</b></div></div><ul>${rows}</ul><div class="hrs"><span>${d.hours}</span><span>${d.crowd}</span></div></a>`);
+  cards.insertAdjacentHTML('beforeend',`<a class="dc" href="#${d.id}"><div class="dc-img"><img src="img/${d.img}" alt="" loading="lazy" style="object-position:${d.imgPos||'center'}"><div class="dc-head"><small>Day ${d.n} · ${d.short}</small><b>${d.park}</b></div></div>${d.bday?'<div style="margin:12px 16px 0;padding:8px 12px;border-radius:10px;font-weight:800;font-size:var(--t-sm);background:linear-gradient(120deg,#c2365b,#7a3fe0)">Thomas’s 14th birthday</div>':''}<ul>${rows}</ul><div class="hrs"><span>${d.hours}</span><span>${d.crowd}</span></div></a>`);
 });
 nav.insertAdjacentHTML('beforeend',`<a href="#tips">Tips</a><a href="print.html">Print</a>`);
 
@@ -497,6 +507,12 @@ const daysEl=document.getElementById('days');
 DAYS.forEach(d=>{
   let n=0;
   const items=d.ev.map(e=>{ n++; e.n=n;
+    if(e.type==='bday') return `<li class="ev bd"><div class="pinno">${I.star}</div><div class="bday"><span class="tag">Birthday · December 21</span><h4>Happy 14th birthday, Thomas</h4><ul>
+        <li><b>Birthday button:</b> free at the Riviera front desk or EPCOT Guest Relations. Cast members will wish him happy birthday all day.</li>
+        <li><b>Birthday ride:</b> Guardians of the Galaxy: Cosmic Rewind at 5:10 PM.</li>
+        <li><b>Birthday dinner:</b> Tutto Italia at 6:25 PM. Add a birthday note to the reservation in the app.</li>
+        <li><b>Optional cake:</b> Disney's Mickey celebration cake (about $45, feeds 4–6) can be pre-ordered with a table-service reservation.</li>
+      </ul></div></li>`;
     if(!booked(e)) return `<li class="ev sug"><div class="pinno">${n}</div><div class="sg"><div class="tm">${e.t}</div><div class="ttl">${e.title}<small>Optional</small></div>${e.note?`<div class="note">${e.note}</div>`:''}</div></li>`;
     const thumb = e.img ? `<img src="img/${e.img}" alt="" loading="lazy">` : `<div class="glyph">${I[e.type==='din'?'dine':(e.glyph||'star')]}</div>`;
     const tcls = e.img?'thumb':'thumb g';
@@ -514,7 +530,7 @@ DAYS.forEach(d=>{
   <section class="day" id="${d.id}"><div class="wrap">
     <div class="banner reveal"><img src="img/${d.img}" alt="${d.imgAlt}" loading="lazy" style="object-position:${d.imgPos||'center'}">
       <div class="in"><span class="daynum">Day ${d.n}</span><div class="date">${d.date}</div><h2>${d.park}</h2>
-      <div class="chips"><span class="chip">${d.hours}</span><span class="chip">${d.early}</span><span class="chip ${d.hot?'hot':''}">${d.crowd}</span></div></div></div>
+      <div class="chips"><span class="chip">${d.hours}</span><span class="chip">${d.early}</span><span class="chip ${d.hot?'hot':''}">${d.crowd}</span>${d.bday?'<span class="chip bdchip">Thomas turns 14</span>':''}</div></div></div>
     <div class="alert">${d.alert}</div>
     <div class="daygrid">
       <ol class="tl">${items}</ol>
@@ -537,7 +553,7 @@ ov.fitBounds(ob,{padding:[24,24]});
 const maps={};
 DAYS.forEach(d=>{
   const m=baseMap('map-'+d.id); maps[d.id]=m; const pts=[]; const seen={};
-  d.ev.forEach(e=>{ if(!e.p||!P[e.p]) return; let ll=P[e.p]; const key=ll.join(); if(seen[key]){seen[key]++; ll=[ll[0]+0.00012*seen[key],ll[1]+0.00012*seen[key]];} else seen[key]=1;
+  d.ev.forEach(e=>{ if(!e.p||!P[e.p]||e.type==='bday') return; let ll=P[e.p]; const key=ll.join(); if(seen[key]){seen[key]++; ll=[ll[0]+0.00012*seen[key],ll[1]+0.00012*seen[key]];} else seen[key]=1;
     L.marker(ll,{icon:pinIcon(HEX[e.type],e.n,!booked(e)),zIndexOffset:booked(e)?1000:0}).addTo(m).bindPopup(`<b>${e.n}. ${e.title}</b><br>${booked(e)?(e.type==='din'?'Reservation ':'Return ')+e.win:e.t}`); pts.push(ll); });
   m.fitBounds(pts,{padding:[28,28],maxZoom:17});
 });
