@@ -4,214 +4,311 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Murray Family Disney Holiday · Dec 18–23, 2026</title>
-<meta name="description" content="Day-by-day Walt Disney World itinerary for December 18–23, 2026: Lightning Lane times, dining reservations, maps and tips.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='19' r='9' fill='%23173057'/><circle cx='7' cy='8' r='6' fill='%23173057'/><circle cx='25' cy='8' r='6' fill='%23173057'/></svg>">
+<meta name="description" content="Day-by-day Walt Disney World itinerary for December 18–23, 2026: confirmed Lightning Lane times, dining reservations, maps and tips.">
+<meta property="og:title" content="Murray Family Disney Holiday · Dec 18–23, 2026">
+<meta property="og:description" content="Every confirmed Lightning Lane and dining reservation, day by day, with maps and tips.">
+<meta property="og:image" content="img/castle2.jpg">
+<meta name="theme-color" content="#0a1330">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='19' r='9' fill='%23e7b85a'/><circle cx='7' cy='8' r='6' fill='%23e7b85a'/><circle cx='25' cy='8' r='6' fill='%23e7b85a'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{
-  --bg:#f7f2e9; --surface:#fffdf8; --surface-2:#efe7d8; --ink:#1c2233; --muted:#5d6475; --faint:#8a8f9c;
-  --navy:#173057; --navy-2:#22427a; --gold:#b8862b; --gold-soft:#f3e3bf; --red:#a3312b; --green:#2f6b4f; --green-soft:#dcebe2;
-  --border:rgba(28,34,51,.12); --radius:14px; --shadow:0 1px 2px rgba(23,48,87,.06),0 6px 20px rgba(23,48,87,.06);
-  --display:'Fraunces',Georgia,serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
-  --text-xs:clamp(.75rem,.72rem + .15vw,.8125rem); --text-sm:clamp(.875rem,.85rem + .15vw,.9375rem); --text-base:clamp(1rem,.97rem + .15vw,1.0625rem);
-  --text-lg:clamp(1.125rem,1.05rem + .4vw,1.375rem); --text-xl:clamp(1.5rem,1.25rem + 1.2vw,2.25rem); --text-hero:clamp(2.4rem,1.6rem + 4vw,4.75rem);
+  --night:#0a1330; --night-2:#121f4a; --indigo:#2b3a8f; --ink:#141a2e; --muted:#5a6178; --faint:#8b91a5;
+  --bg:#f6f3ee; --surface:#ffffff; --line:rgba(20,26,46,.10);
+  --gold:#e7b85a; --gold-deep:#b9852a; --gold-soft:#fbf0d6;
+  --ll:#3457d5; --ll-soft:#e8edff; --sp:#7a3fe0; --sp-soft:#f1e9ff; --din:#c98a1c; --din-soft:#fff3dc;
+  --berry:#c2365b;
+  --r:18px; --r-lg:26px;
+  --shadow:0 1px 2px rgba(10,19,48,.06),0 10px 30px rgba(10,19,48,.08);
+  --shadow-lg:0 2px 4px rgba(10,19,48,.08),0 24px 60px rgba(10,19,48,.18);
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --t-xs:clamp(.75rem,.72rem + .12vw,.8125rem); --t-sm:clamp(.875rem,.85rem + .12vw,.9375rem); --t-base:clamp(1rem,.97rem + .12vw,1.0625rem);
+  --t-lg:clamp(1.125rem,1.05rem + .35vw,1.35rem); --t-xl:clamp(1.6rem,1.2rem + 1.6vw,2.6rem); --t-hero:clamp(2.6rem,1.4rem + 5.4vw,6rem);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:var(--body);font-size:var(--text-base);line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-a{color:var(--navy-2)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
-/* hero */
-.hero{background:radial-gradient(1200px 500px at 80% -10%,#2b4f8c 0%,transparent 60%),linear-gradient(160deg,#0f2142 0%,#173057 55%,#1d3b6b 100%);color:#f7f2e9;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 12% 30%,rgba(255,255,255,.8) 0 1px,transparent 2px),radial-gradient(circle at 70% 20%,rgba(255,255,255,.6) 0 1px,transparent 2px),radial-gradient(circle at 40% 70%,rgba(255,255,255,.5) 0 1px,transparent 2px),radial-gradient(circle at 88% 60%,rgba(255,255,255,.7) 0 1px,transparent 2px),radial-gradient(circle at 25% 85%,rgba(255,255,255,.5) 0 1px,transparent 2px),radial-gradient(circle at 58% 45%,rgba(243,227,191,.8) 0 1px,transparent 2px);background-size:420px 300px;opacity:.55;pointer-events:none}
-.hero .wrap{position:relative;z-index:1;padding-top:clamp(48px,9vw,110px);padding-bottom:clamp(40px,7vw,80px)}
-.eyebrow{font-size:var(--text-xs);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
-.hero h1{font-family:var(--display);font-weight:700;font-size:var(--text-hero);line-height:1.02;margin:14px 0 18px;max-width:14ch;letter-spacing:-.01em}
-.hero h1 em{font-style:normal;color:#e9c77d}
-.hero p.lede{max-width:60ch;color:#d9dfeb;font-size:var(--text-lg);line-height:1.5}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 14px;font-size:var(--text-sm);color:#f2ecdf}
-.fact b{color:#fff}
-.countdown{margin-top:22px;font-size:var(--text-sm);color:#e9c77d;font-weight:600}
-/* nav */
-nav.days{position:sticky;top:0;z-index:1000;background:rgba(247,242,233,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
-nav.days .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
-nav.days .wrap::-webkit-scrollbar{display:none}
-nav.days a{flex:0 0 auto;text-decoration:none;color:var(--ink);font-size:var(--text-sm);font-weight:600;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:var(--surface);white-space:nowrap}
-nav.days a:hover,nav.days a.active{background:var(--navy);color:#fff;border-color:var(--navy)}
-section{padding:clamp(40px,6vw,72px) 0}
-h2{font-family:var(--display);font-size:var(--text-xl);line-height:1.15;font-weight:700;color:var(--navy);letter-spacing:-.005em}
-h3{font-size:var(--text-lg);line-height:1.3;font-weight:700}
-.sub{color:var(--muted);margin-top:6px;max-width:70ch}
-/* glance table */
-.glance{margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-.glance table{width:100%;border-collapse:collapse;font-size:var(--text-sm)}
-.glance th,.glance td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--border);vertical-align:top}
-.glance th{background:var(--surface-2);font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.glance tr:last-child td{border-bottom:0}
-.glance td:first-child{font-weight:700;white-space:nowrap}
-.glance a{font-weight:600;text-decoration:none}
-@media (max-width:720px){.glance table,.glance tbody,.glance tr,.glance td{display:block}.glance thead{display:none}.glance tr{padding:12px 16px;border-bottom:1px solid var(--border)}.glance td{border:0;padding:2px 0}}
-/* overview */
-.two{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:24px}
-@media (max-width:860px){.two{grid-template-columns:1fr}}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
-.map{height:380px;border-radius:var(--radius);border:1px solid var(--border);box-shadow:var(--shadow);z-index:1}
-.transit li{list-style:none;padding:10px 0;border-bottom:1px dashed var(--border);font-size:var(--text-sm)}
-.transit li:last-child{border:0}
-.transit b{display:block;font-size:var(--text-base);color:var(--navy)}
-/* day */
-.day{border-top:1px solid var(--border)}
-.day-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
-.day-date{font-size:var(--text-xs);letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold)}
-.park-tag{display:inline-block;margin-top:4px}
-.meta{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:var(--text-xs);font-weight:600;padding:5px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--muted)}
-.chip.hot{background:#f6dedb;color:var(--red);border-color:transparent}
-.day-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:22px;align-items:start}
-@media (max-width:900px){.day-grid{grid-template-columns:1fr}}
-.side{position:sticky;top:72px;display:flex;flex-direction:column;gap:16px}
-@media (max-width:900px){.side{position:static}}
-.timeline{list-style:none;position:relative}
-.timeline::before{content:"";position:absolute;left:72px;top:8px;bottom:8px;width:2px;background:var(--surface-2)}
-@media (max-width:520px){.timeline::before{left:60px}}
-.ev{display:grid;grid-template-columns:52px 22px 1fr;gap:0 10px;padding:8px 0}
-@media (max-width:520px){.ev{grid-template-columns:44px 18px 1fr;gap:0 8px}}
-.ev .t{font-size:var(--text-xs);font-weight:700;color:var(--muted);text-align:right;padding-top:14px;line-height:1.2}
-.ev .dot{width:22px;height:22px;border-radius:50%;margin-top:11px;background:var(--surface);border:2px solid var(--faint);display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--muted);position:relative;z-index:1}
-@media (max-width:520px){.ev .dot{width:18px;height:18px;font-size:10px}}
-.ev.booked .dot{background:var(--navy);border-color:var(--navy);color:#fff}
-.ev.dining .dot{background:var(--gold);border-color:var(--gold);color:#fff}
-.ev .body{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px}
-.ev.booked .body{border-left:4px solid var(--navy)}
-.ev.dining .body{border-left:4px solid var(--gold)}
-.ev.show .body{border-left:4px solid var(--red)}
-.ev .title{font-weight:700;line-height:1.35}
-.ev .badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:6px;margin-bottom:5px}
-.b-ll{background:#dfe6f3;color:var(--navy)}
-.b-sp{background:#e6dcf3;color:#4b2e83}
-.b-din{background:var(--gold-soft);color:#7a5511}
-.b-sug{background:var(--surface-2);color:var(--muted)}
-.b-show{background:#f6dedb;color:var(--red)}
-.ev .win{font-size:var(--text-sm);font-weight:600;color:var(--navy-2)}
-.ev .note{font-size:var(--text-sm);color:var(--muted);margin-top:4px}
-.tips h3{font-size:var(--text-base);margin-bottom:8px;color:var(--navy)}
-.tips ul{padding-left:18px;font-size:var(--text-sm);color:var(--ink)}
-.tips li{margin:6px 0}
-.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:var(--text-xs);color:var(--muted);margin-top:16px}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--faint)}
-.legend .l-ll::before{background:var(--navy)}.legend .l-din::before{background:var(--gold)}.legend .l-show::before{background:var(--red)}
-.alert{background:#fff6e5;border:1px solid #edd5a3;border-radius:12px;padding:12px 14px;font-size:var(--text-sm);margin-top:16px}
-.alert b{color:#7a5511}
-/* pins */
-.pin{width:26px;height:26px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.3)}
-.pin span{transform:rotate(45deg);color:#fff;font:700 11px var(--body)}
-.leaflet-popup-content{font-family:var(--body);font-size:13px;margin:10px 12px}
-.leaflet-popup-content b{color:var(--navy)}
-/* tips grid */
-.tipgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:24px}
-.tipgrid .card h3{font-family:var(--display);font-size:var(--text-lg);color:var(--navy);margin-bottom:8px}
-.tipgrid ul{padding-left:18px;font-size:var(--text-sm)}
-.tipgrid li{margin:6px 0}
-.heights{display:grid;grid-template-columns:1fr auto;gap:4px 12px;font-size:var(--text-sm)}
-.heights div:nth-child(even){font-weight:700;color:var(--navy);text-align:right}
-footer{background:#0f2142;color:#c9d1e2;padding:40px 0 56px;font-size:var(--text-sm)}
-footer h3{color:#fff;font-family:var(--display);font-size:var(--text-lg);margin-bottom:10px}
-footer a{color:#e9c77d}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--body);font-size:var(--t-base);line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:var(--indigo)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,36px)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--night)}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;transform:scale(1.04);animation:drift 24s ease-in-out infinite alternate}
+@keyframes drift{to{transform:scale(1.12) translateY(-1.5%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(180deg,rgba(10,19,48,.35) 0%,rgba(10,19,48,.15) 35%,rgba(10,19,48,.85) 78%,var(--night) 100%),
+  radial-gradient(900px 500px at 10% 100%,rgba(43,58,143,.55),transparent 70%)}
+.stars{position:absolute;inset:0;z-index:2;pointer-events:none}
+.stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px rgba(255,240,200,.8);opacity:0;animation:tw 4s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.6)}50%{opacity:.95;transform:scale(1)}}
+.hero .wrap{position:relative;z-index:3;width:100%;padding-top:120px;padding-bottom:clamp(40px,7vw,80px)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:var(--t-xs);letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--gold);background:rgba(10,19,48,.45);border:1px solid rgba(231,184,90,.35);padding:7px 14px;border-radius:999px;backdrop-filter:blur(8px)}
+.hero h1{font-size:var(--t-hero);font-weight:800;margin:20px 0 18px;max-width:13ch;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero h1 .glow{background:linear-gradient(100deg,#fff3cf 0%,#e7b85a 45%,#ffd98a 70%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{max-width:56ch;font-size:var(--t-lg);color:#dfe4f3;line-height:1.5}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;max-width:960px}
+@media (max-width:820px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:14px 16px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.fact span{display:block;font-size:var(--t-xs);text-transform:uppercase;letter-spacing:.12em;color:#b9c2e0;font-weight:600}
+.fact b{display:block;font-family:var(--display);font-size:var(--t-lg);font-weight:700;color:#fff;margin-top:2px;line-height:1.2}
+.countdown{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-weight:700;color:var(--night);background:var(--gold);padding:10px 18px;border-radius:999px;font-size:var(--t-sm);box-shadow:0 8px 30px rgba(231,184,90,.35)}
+.countdown::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--night);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+/* ---------- NAV ---------- */
+nav.top{position:sticky;top:0;z-index:1000;background:rgba(10,19,48,.82);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.08)}
+nav.top .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.05rem;white-space:nowrap;flex-shrink:0}
+.logo svg{width:26px;height:26px}
+@media (max-width:640px){.logo span{display:none}}
+#daynav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+#daynav::-webkit-scrollbar{display:none}
+#daynav a{flex-shrink:0;text-decoration:none;color:#c9d0e8;font-size:var(--t-sm);font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid transparent;transition:.2s}
+#daynav a:hover{color:#fff;background:rgba(255,255,255,.08)}
+#daynav a.active{background:var(--gold);color:var(--night)}
+
+/* ---------- SECTIONS ---------- */
+section{padding:clamp(56px,8vw,104px) 0}
+.kicker{font-size:var(--t-xs);letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--gold-deep)}
+.h2{font-size:var(--t-xl);font-weight:800;margin:8px 0 10px}
+.sub{color:var(--muted);max-width:68ch}
+
+/* Confirmed board */
+.board{background:linear-gradient(180deg,var(--night) 0%,var(--night-2) 100%);color:#fff;position:relative;overflow:hidden}
+.board::after{content:"";position:absolute;inset:auto -20% -40% -20%;height:70%;background:radial-gradient(closest-side,rgba(231,184,90,.18),transparent);pointer-events:none}
+.board .sub{color:#b9c2e0}
+.board .kicker{color:var(--gold)}
+.key{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.key span{display:inline-flex;align-items:center;gap:8px;font-size:var(--t-xs);font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.key span::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c)}
+.daycards{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:18px;margin-top:32px;position:relative;z-index:1}
+.dc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .25s,border-color .25s,background .25s}
+.dc:hover{transform:translateY(-4px);border-color:rgba(231,184,90,.55);background:rgba(255,255,255,.09)}
+.dc-img{position:relative;height:150px;overflow:hidden}
+.dc-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.dc:hover .dc-img img{transform:scale(1.06)}
+.dc-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(10,19,48,.9))}
+.dc-head{position:absolute;left:16px;right:16px;bottom:12px;z-index:1}
+.dc-head small{display:block;font-size:var(--t-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.dc-head b{font-family:var(--display);font-size:1.35rem;font-weight:800;line-height:1.1}
+.dc ul{list-style:none;padding:14px 16px 18px;display:grid;gap:8px}
+.dc li{display:grid;grid-template-columns:78px 1fr;gap:10px;align-items:baseline;font-size:var(--t-sm);line-height:1.35}
+.dc li .tm{font-weight:800;color:#fff;font-variant-numeric:tabular-nums}
+.dc li .nm{font-weight:700;color:#fff;border-left:3px solid var(--c);padding-left:9px}
+.dc li .nm em{font-style:normal;display:block;font-weight:500;color:#aab3d4;font-size:var(--t-xs)}
+.dc .hrs{margin-top:auto;padding:10px 16px;border-top:1px solid rgba(255,255,255,.1);font-size:var(--t-xs);color:#aab3d4;display:flex;justify-content:space-between;gap:8px}
+
+/* Overview */
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:30px}
+@media (max-width:900px){.split{grid-template-columns:1fr}}
+.map{height:420px;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);z-index:1;background:#dfe4ee}
+.card{background:var(--surface);border-radius:var(--r-lg);padding:clamp(20px,3vw,28px);box-shadow:var(--shadow);border:1px solid var(--line)}
+.card h3{font-size:1.3rem;font-weight:800;margin-bottom:12px}
+.transit{list-style:none;display:grid;gap:12px}
+.transit li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start;font-size:var(--t-sm);color:var(--muted)}
+.transit li b{display:block;color:var(--ink);font-size:var(--t-base)}
+.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold-deep)}
+.ico svg{width:20px;height:20px}
+.photostrip{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.photostrip figure{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:16/10;box-shadow:var(--shadow)}
+.photostrip img{width:100%;height:100%;object-fit:cover}
+.photostrip figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-weight:700;font-size:var(--t-sm);text-shadow:0 2px 10px rgba(0,0,0,.6)}
+.photostrip figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(0,0,0,.55))}
+.photostrip figcaption{z-index:1}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:var(--t-xs);color:var(--muted);font-weight:600}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend span::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--c)}
+
+/* ---------- DAY ---------- */
+.day{padding-top:clamp(40px,6vw,72px)}
+.banner{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:clamp(260px,38vw,420px);display:flex;align-items:flex-end;box-shadow:var(--shadow-lg);color:#fff;isolation:isolate}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.banner::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,19,48,0) 25%,rgba(10,19,48,.88) 100%),linear-gradient(90deg,rgba(10,19,48,.55),transparent 65%)}
+.banner .in{padding:clamp(20px,4vw,40px);width:100%}
+.daynum{display:inline-block;font-weight:800;font-size:var(--t-xs);letter-spacing:.16em;text-transform:uppercase;background:var(--gold);color:var(--night);padding:5px 12px;border-radius:999px}
+.banner .date{margin-top:12px;font-weight:600;color:#dfe4f3}
+.banner h2{font-size:clamp(2rem,1.2rem + 3.6vw,4rem);font-weight:800;margin-top:2px;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:var(--t-xs);font-weight:700;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.chip.hot{background:rgba(194,54,91,.85);border-color:transparent}
+.alert{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:14px;padding:14px 18px;font-size:var(--t-sm);box-shadow:var(--shadow)}
+.daygrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+@media (max-width:960px){.daygrid{grid-template-columns:1fr}}
+.side{position:sticky;top:84px;display:grid;gap:16px}
+@media (max-width:960px){.side{position:static}}
+.side .map{height:380px}
+
+/* timeline */
+.tl{list-style:none;position:relative;display:grid;gap:12px}
+.tl::before{content:"";position:absolute;left:23px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--gold),rgba(231,184,90,.15))}
+.ev{position:relative;display:grid;grid-template-columns:48px 1fr;gap:12px;align-items:start}
+.pinno{position:relative;z-index:1;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;background:var(--c);box-shadow:0 0 0 5px var(--bg)}
+.ev.sug .pinno{width:34px;height:34px;margin:7px;font-size:.8rem;background:#fff;color:var(--faint);border:2px solid #d6d9e2;box-shadow:0 0 0 5px var(--bg)}
+/* booked card */
+.bk{background:var(--surface);border-radius:var(--r);box-shadow:var(--shadow);border:1px solid var(--line);overflow:hidden;display:grid;grid-template-columns:120px 1fr;position:relative}
+.bk::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c);z-index:1}
+@media (max-width:560px){.bk{grid-template-columns:1fr}.bk .thumb{height:140px}.bk .thumb.g{height:52px}.thumb .glyph svg{width:26px;height:26px}.win{font-size:.95rem;white-space:nowrap}.ev{grid-template-columns:36px 1fr;gap:10px}.pinno{width:36px;height:36px;font-size:.85rem}.ev.sug .pinno{width:28px;height:28px;margin:4px}.tl::before{left:17px}.bk h4{font-size:1.15rem}}
+.thumb{position:relative;background:linear-gradient(135deg,var(--c),var(--night));min-height:100%;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.thumb .glyph{position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.9)}
+.thumb .glyph svg{width:38px;height:38px}
+.bk .body{padding:14px 16px 16px 18px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--c);background:var(--cs);padding:4px 9px;border-radius:6px}
+.tag svg{width:12px;height:12px}
+.bk h4{font-family:var(--display);font-size:1.3rem;font-weight:800;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
+.win{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1.05rem;color:var(--ink);background:var(--cs);border:1px solid color-mix(in srgb,var(--c) 30%,transparent);padding:6px 12px;border-radius:10px;font-variant-numeric:tabular-nums}
+.win svg{width:16px;height:16px;color:var(--c)}
+.bk .note{margin-top:10px;font-size:var(--t-sm);color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:var(--t-sm);font-weight:700;padding:8px 14px;border-radius:999px;background:var(--night);color:#fff;transition:.2s}
+.btn:hover{background:var(--indigo)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{background:var(--gold-soft)}
+.btn svg{width:14px;height:14px}
+/* suggested */
+.sg{padding:10px 4px 6px}
+.sg .tm{font-size:var(--t-xs);font-weight:700;color:var(--faint);letter-spacing:.04em}
+.sg .ttl{font-weight:600;color:#3b4260;font-size:var(--t-sm)}
+.sg .ttl small{font-weight:700;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-left:6px}
+.sg .note{font-size:var(--t-xs);color:var(--faint);margin-top:2px}
+.tips h3{display:flex;align-items:center;gap:10px}
+.tips ul{padding-left:18px;font-size:var(--t-sm);color:var(--muted);display:grid;gap:6px}
+
+/* Tips section */
+.tipgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin-top:30px}
+.tipgrid .card ul{padding-left:18px;font-size:var(--t-sm);color:var(--muted);display:grid;gap:7px}
+.tipgrid .card .ico{margin-bottom:14px}
+.heights{display:grid;grid-template-columns:1fr auto;gap:8px 14px;font-size:var(--t-sm)}
+.heights div:nth-child(odd){color:var(--muted)}
+.heights div:nth-child(even){font-weight:800;text-align:right}
+
+/* Footer */
+footer{background:var(--night);color:#b9c2e0;padding:56px 0 64px;font-size:var(--t-sm)}
+footer h3{color:#fff;font-size:1.3rem;margin-bottom:10px}
+footer a{color:var(--gold)}
 footer ul{padding-left:18px;columns:2;column-gap:32px}
 @media (max-width:720px){footer ul{columns:1}}
 footer li{margin:4px 0;break-inside:avoid}
-.print-btn{margin-top:14px;display:inline-block;background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:8px 16px;font:600 var(--text-sm) var(--body);cursor:pointer;text-decoration:none}
+.credits{margin-top:28px;font-size:var(--t-xs);color:#8d97bb}
+.credits a{color:#c8cfe6}
+
+/* leaflet pins */
+.pin{width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:grid;place-items:center;border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35)}
+.pin span{transform:rotate(45deg);color:#fff;font:800 11px var(--body)}
+.pin.sm{width:22px;height:22px;opacity:.85}
+.pin.sm span{font-size:9px}
+.leaflet-popup-content{font-family:var(--body);font-size:13px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
 
 <header class="hero">
+  <img class="hero-img" src="img/castle2.jpg" alt="Cinderella Castle lit with white holiday lights at night">
+  <div class="stars" id="stars"></div>
   <div class="wrap">
     <div class="eyebrow">Walt Disney World · Christmas week 2026</div>
-    <h1>The Murray Family <em>Holiday</em> at Disney</h1>
-    <p class="lede">Six days, four parks, and every Lightning Lane and dining reservation in one place, with the walking order between them, maps for each day, and the holiday extras worth catching.</p>
+    <h1>The Murray Family <span class="glow">Holiday</span> at Disney</h1>
+    <p class="lede">Six days, four parks, and every confirmed Lightning Lane and dining reservation in one place, with the walking order between them, a map for each day, and tips.</p>
     <div class="facts">
-      <div class="fact"><b>Dates</b> Fri Dec 18 – Wed Dec 23</div>
-      <div class="fact"><b>Home base</b> Disney's Riviera Resort</div>
-      <div class="fact"><b>Parks</b> Animal Kingdom · Magic Kingdom · Hollywood Studios ×2 · EPCOT</div>
-      <div class="fact"><b>Booked</b> 18 Lightning Lanes · 10 meals</div>
+      <div class="fact"><span>Dates</span><b>Dec 18 – 23</b></div>
+      <div class="fact"><span>Home base</span><b>Riviera Resort</b></div>
+      <div class="fact"><span>Lightning Lanes</span><b id="f-ll">18 booked</b></div>
+      <div class="fact"><span>Dining</span><b id="f-din">8 booked</b></div>
     </div>
-    <div class="countdown" id="countdown"></div>
+    <div class="countdown" id="countdown">Countdown</div>
   </div>
 </header>
 
-<nav class="days" aria-label="Trip days">
-  <div class="wrap" id="daynav">
-    <a href="#overview">Overview</a>
+<nav class="top" aria-label="Trip days">
+  <div class="wrap">
+    <a class="logo" href="#top" onclick="window.scrollTo({top:0});return false;" aria-label="Back to top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="19" r="9" fill="#e7b85a"/><circle cx="7" cy="8.5" r="6" fill="#e7b85a"/><circle cx="25" cy="8.5" r="6" fill="#e7b85a"/></svg>
+      <span>Murray Holiday</span>
+    </a>
+    <div id="daynav"><a href="#booked">Booked</a><a href="#overview">Getting around</a></div>
   </div>
 </nav>
 
 <main>
+  <section class="board" id="booked">
+    <div class="wrap">
+      <div class="kicker">Everything that's confirmed</div>
+      <h2 class="h2">The week at a glance</h2>
+      <p class="sub">Only your confirmed reservations and Lightning Lane return windows are listed here. Tap any day for the full plan and map.</p>
+      <div class="key"><span style="--c:var(--ll)">Lightning Lane Multi Pass</span><span style="--c:var(--sp)">Lightning Lane Single Pass</span><span style="--c:var(--din)">Dining reservation</span></div>
+      <div class="daycards" id="daycards"></div>
+    </div>
+  </section>
+
   <section id="overview">
     <div class="wrap">
-      <h2>The week at a glance</h2>
-      <p class="sub">Park hours are Disney's published December 2026 hours. Disney can change hours and show times, so check the My Disney Experience app each morning.</p>
-      <div class="glance"><table>
-        <thead><tr><th>Day</th><th>Park</th><th>Hours</th><th>Lightning Lanes</th><th>Dining</th></tr></thead>
-        <tbody id="glance"></tbody>
-      </table></div>
-
-      <div class="two">
+      <div class="kicker">Home base</div>
+      <h2 class="h2">Getting around from the Riviera</h2>
+      <p class="sub">The Riviera sits on the Skyliner, so EPCOT and Hollywood Studios are a gondola ride away. Park hours below are Disney's published December 2026 hours, so check the My Disney Experience app each morning.</p>
+      <div class="split">
         <div>
           <div id="map-overview" class="map" role="img" aria-label="Map of Disney's Riviera Resort and the four theme parks"></div>
-          <div class="legend"><span class="l-ll">Theme parks</span><span class="l-din">Resorts</span><span class="l-show">Skyliner stations</span></div>
+          <div class="legend"><span style="--c:var(--ll)">Theme parks</span><span style="--c:var(--din)">Resorts</span><span style="--c:var(--berry)">Skyliner stations</span></div>
         </div>
         <div class="card">
-          <h3 style="color:var(--navy);margin-bottom:6px">Getting around from the Riviera</h3>
+          <h3>How to get to each park</h3>
           <ul class="transit">
-            <li><b>EPCOT · Skyliner, direct</b>Riviera station to EPCOT's International Gateway (back entrance by France). No transfer; about 10 minutes.</li>
-            <li><b>Hollywood Studios · Skyliner, one change</b>Ride to Caribbean Beach, then change to the Hollywood Studios line. Allow 20–25 minutes.</li>
-            <li><b>Magic Kingdom · Bus</b>Direct resort bus to the Magic Kingdom bus loop. Allow 30–40 minutes door to door.</li>
-            <li><b>Animal Kingdom · Bus</b>Direct resort bus. Allow 25–35 minutes.</li>
-            <li><b>Polynesian (Wed breakfast) · Rideshare</b>Uber/Lyft or Minnie Van is about 15 minutes. By Disney transport it means Skyliner + two monorails, 45+ minutes.</li>
+            <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l18 4"/><rect x="6" y="9" width="12" height="10" rx="3"/><path d="M12 6v3M6 14h12"/></svg></div><div><b>EPCOT · Skyliner, direct</b>Riviera station to EPCOT's International Gateway (back entrance by France). About 10 minutes.</div></li>
+            <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l18 4"/><rect x="6" y="9" width="12" height="10" rx="3"/><path d="M12 6v3M6 14h12"/></svg></div><div><b>Hollywood Studios · Skyliner, one change</b>Ride to Caribbean Beach, then change to the Hollywood Studios line. Allow 20–25 minutes.</div></li>
+            <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 18v3M16 18v3"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/></svg></div><div><b>Magic Kingdom · Bus</b>Direct resort bus to the Magic Kingdom bus loop. Allow 30–40 minutes.</div></li>
+            <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="3"/><path d="M4 11h16M8 18v3M16 18v3"/><circle cx="8" cy="14.5" r=".8"/><circle cx="16" cy="14.5" r=".8"/></svg></div><div><b>Animal Kingdom · Bus</b>Direct resort bus. Allow 25–35 minutes.</div></li>
+            <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-6.5A2 2 0 0 0 15.6 9H8.4a2 2 0 0 0-1.9 1.5z"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="16.5" cy="17.5" r="1.8"/></svg></div><div><b>Polynesian (Wed breakfast) · Rideshare</b>Uber, Lyft or Minnie Van, about 15 minutes. Disney transport takes 45+ minutes.</div></li>
           </ul>
-          <p class="sub" style="font-size:var(--text-xs)">The Skyliner pauses for lightning and high winds; buses are the backup.</p>
+          <p class="sub" style="font-size:var(--t-xs);margin-top:14px">The Skyliner pauses for lightning and high winds; buses are the backup.</p>
         </div>
+      </div>
+      <div class="photostrip">
+        <figure><img src="img/riviera.jpg" alt="Disney's Riviera Resort reflected on the water at night" loading="lazy"><figcaption>Disney's Riviera Resort</figcaption></figure>
+        <figure><img src="img/sky.jpg" alt="Disney Skyliner gondolas over the water near EPCOT's International Gateway" loading="lazy"><figcaption>Skyliner to EPCOT</figcaption></figure>
       </div>
     </div>
   </section>
 
   <div id="days"></div>
 
-  <section id="tips" style="border-top:1px solid var(--border)">
+  <section id="tips">
     <div class="wrap">
-      <h2>Tips for this trip</h2>
+      <div class="kicker">Before you go</div>
+      <h2 class="h2">Tips for this trip</h2>
       <p class="sub">This is the week before Christmas. Crowd forecasts put it at 8–9 out of 10, so the plan front-loads rides and leans on your Lightning Lanes.</p>
       <div class="tipgrid">
-        <div class="card"><h3>Lightning Lane playbook</h3><ul>
-          <li>Each Multi Pass window is one hour. Aim to scan in at the start so later windows aren't squeezed.</li>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Lightning Lane playbook</h3><ul>
+          <li>Each Multi Pass window is one hour. Scan in at the start so later windows aren't squeezed.</li>
           <li>As soon as you scan into one, open the app and book the next available Multi Pass ride. Keep stacking all day.</li>
           <li>Single Pass rides (TRON, Rise of the Resistance, Cosmic Rewind) are one per day and can't be replaced, so protect those windows.</li>
-          <li>The app's "overlap" warnings are expected on back-to-back windows. Each day below lists the walking order that makes them work.</li>
+          <li>The app's "overlap" warnings are expected on back-to-back windows. Each day lists the walking order that makes them work.</li>
         </ul></div>
-        <div class="card"><h3>Mornings</h3><ul>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3>Mornings</h3><ul>
           <li>As Riviera guests you get Early Entry, 30 minutes before opening, at every park.</li>
           <li>Use it on headliners that aren't in your Lightning Lane list (Flight of Passage, Seven Dwarfs Mine Train, Frozen Ever After, Smugglers Run).</li>
-          <li>Plan to be at the Skyliner or bus stop 45 minutes before Early Entry starts.</li>
+          <li>Be at the Skyliner or bus stop 45 minutes before Early Entry starts.</li>
         </ul></div>
-        <div class="card"><h3>What to pack</h3><ul>
-          <li>Mid-December Orlando usually means highs in the low 70s and evenings in the 50s. Bring layers for after dark.</li>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg></div><h3>What to pack</h3><ul>
+          <li>Mid-December Orlando usually means highs in the low 70s and evenings in the 50s. Bring layers.</li>
           <li>Ponchos and a dry pair of socks for Kali River Rapids on Friday.</li>
-          <li>Portable phone charger. The app does a lot of work this week.</li>
-          <li>Light sweater for indoor dining; restaurants run cold.</li>
+          <li>A portable phone charger. The app does a lot of work this week.</li>
+          <li>A light sweater for indoor dining; restaurants run cold.</li>
         </ul></div>
-        <div class="card"><h3>Holiday extras on your dates</h3><ul>
-          <li><b>EPCOT Mon 12/21:</b> Candlelight Processional narrated by Henry Winkler (4:45, 6:30 and 8:00 PM).</li>
-          <li><b>Hollywood Studios Sun & Tue:</b> Sunset Seasons Greetings projections on Tower of Terror. No Jollywood party either night, so everyone gets it.</li>
-          <li><b>Animal Kingdom Fri:</b> Tree of Life Awakenings Holiday Edition after dark, plus the Merry Menagerie puppets.</li>
-          <li><b>Magic Kingdom Sat:</b> a regular night with no party, so you get Happily Ever After and the Starlight parade.</li>
-          <li>Holiday soundtracks on Rock 'n' Roller Coaster and Cosmic Rewind.</li>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6H9zM12 7l4 7H8zM12 12l5 8H7z"/><path d="M12 20v2"/></svg></div><h3>Holiday touches on your rides</h3><ul>
+          <li>Rock 'n' Roller Coaster and Guardians of the Galaxy: Cosmic Rewind both play holiday soundtracks this season.</li>
+          <li>Jungle Cruise becomes the Jingle Cruise at Magic Kingdom.</li>
+          <li>EPCOT's Festival of the Holidays food booths (Holiday Kitchens) line World Showcase on Monday.</li>
+          <li>Sunset Blvd., Main Street and the Grand Floridian's gingerbread display are all decorated for photos.</li>
         </ul></div>
-        <div class="card"><h3>Height requirements</h3>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M8 7h8M8 17h8"/></svg></div><h3>Height requirements</h3>
           <div class="heights">
             <div>Rock 'n' Roller Coaster</div><div>48 in</div>
             <div>TRON Lightcycle / Run</div><div>48 in</div>
@@ -223,11 +320,11 @@ footer li{margin:4px 0;break-inside:avoid}
             <div>Na'vi River · Pirates · Buzz · Toy Story Mania · Remy · Spaceship Earth</div><div>Any</div>
           </div>
         </div>
-        <div class="card"><h3>Dining notes</h3><ul>
+        <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v9a2 2 0 0 0 2 2v9M11 2v6a2 2 0 0 1-2 2M7 2v6M17 2c-2 2-2 6 0 8v12"/></svg></div><h3>Dining notes</h3><ul>
           <li>Check in on the app about 10 minutes early; you'll get a text when the table is ready.</li>
-          <li>Running late? Call or message the restaurant through the app. Most hold about 15 minutes.</li>
-          <li>Use Mobile Order for quick lunches. Order 30–60 minutes before you'll be hungry; pickup windows fill on busy days.</li>
-          <li>Must-orders: Tonga Toast (Kona), Cobb salad and grapefruit cake (Brown Derby), the Skipper Canteen's "falls" dessert, cast-iron dishes at Topolino's.</li>
+          <li>Running late? Message the restaurant through the app. Most hold about 15 minutes.</li>
+          <li>Use Mobile Order for quick lunches. Order 30–60 minutes before you'll be hungry.</li>
+          <li>Must-orders: Tonga Toast (Kona), Cobb salad and grapefruit cake (Brown Derby), the Skipper Canteen's "falls" dessert.</li>
         </ul></div>
       </div>
     </div>
@@ -237,22 +334,20 @@ footer li{margin:4px 0;break-inside:avoid}
 <footer>
   <div class="wrap">
     <h3>Sources & fine print</h3>
-    <p style="max-width:75ch;margin-bottom:14px">Reservations and Lightning Lane windows come from the family's My Disney Experience plans. Park hours, events and show times are from the sources below as of December 12, 2026 and can change. Confirm in the app the day of.</p>
+    <p style="max-width:75ch;margin-bottom:14px">Reservations and Lightning Lane windows come from the family's My Disney Experience plans. Park hours and events are from the sources below as of December 12, 2026 and can change. Confirm in the app the day of.</p>
     <ul>
       <li><a href="https://disneyworld.disney.go.com/calendars/five-day/">Disney World hours & events calendar</a></li>
       <li><a href="https://whistlewhileyouwork.com/live/park-hours/2026-12/">December 2026 park hours (day by day)</a></li>
       <li><a href="https://ropedropnews.com/hours/walt-disney-world/2026-12">Rope Drop News crowd forecasts</a></li>
-      <li><a href="https://www.disneyinfo.com/wdwinfo/hours/december2026.cfm">December 2026 show times</a></li>
       <li><a href="https://disneyworld.disney.go.com/events-tours/magic-kingdom/mickeys-very-merry-Christmas-party/">Mickey's Very Merry Christmas Party dates</a></li>
       <li><a href="https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/">Disney Jollywood Nights dates</a></li>
-      <li><a href="https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival-entertainment/">Candlelight Processional narrators & times</a></li>
-      <li><a href="https://whistlewhileyouwork.com/guides/disney-starlight-parade/">Disney Starlight parade schedule</a></li>
       <li><a href="https://disneyworld.disney.go.com/events-tours/holidays/">Holidays at Walt Disney World</a></li>
       <li><a href="https://disneyworld.disney.go.com/attractions/hollywood-studios/rock-and-roller-coaster-starring-muppets/">Rock 'n' Roller Coaster Starring The Muppets</a></li>
       <li><a href="https://disneyworld.disney.go.com/attractions/epcot/soarin-across-america/">Soarin' Across America</a></li>
-      <li><a href="https://hauntedattractionnetwork.com/disney-world-christmas/">What a regular ticket covers at Christmas</a></li>
+      <li><a href="https://disneyworld.disney.go.com/dining/">Walt Disney World dining (restaurant pages)</a></li>
     </ul>
-    <p style="margin-top:16px;font-size:var(--text-xs);color:#8f9ab3">Map data © OpenStreetMap contributors. Unofficial family planner, not affiliated with Disney.</p>
+    <div class="credits" id="credits"></div>
+    <p class="credits">Map data © OpenStreetMap contributors. Unofficial family planner, not affiliated with Disney.</p>
   </div>
 </footer>
 
@@ -261,181 +356,210 @@ footer li{margin:4px 0;break-inside:avoid}
 const P = {
   riviera:[28.36574,-81.54219], topolino:[28.36563,-81.54177], rivSky:[28.36549,-81.54413], cbSky:[28.35912,-81.54495], igSky:[28.36999,-81.55339], dhsSky:[28.35907,-81.55707],
   ak:[28.3556,-81.59011], akBus:[28.3533,-81.59101], fop:[28.35486,-81.59283], safari:[28.35973,-81.59241], tol:[28.35793,-81.59064], navi:[28.35476,-81.59219], kali:[28.35939,-81.5882], everest:[28.35861,-81.5872],
-  mk:[28.41909,-81.58143], mkBus:[28.41574,-81.57876], sdmt:[28.42063,-81.58005], pan:[28.42015,-81.582], mansion:[28.42085,-81.5829], jungle:[28.41794,-81.58347], pirates:[28.41772,-81.58493], beak:[28.41795,-81.5845], buzz:[28.41802,-81.57978], space:[28.41915,-81.57725], skipper:[28.41861,-81.58251], castle:[28.4195,-81.58118], tron:[28.42051,-81.57672],
-  dhs:[28.3573,-81.56009], rnrc:[28.35964,-81.56152], scifi:[28.3558,-81.55977], tot:[28.36002,-81.55994], tsm:[28.35602,-81.56133], derby:[28.35769,-81.56019], rotr:[28.35429,-81.56048], slinky:[28.35609,-81.5628], rodeo:[28.35705,-81.562], railway:[28.35626,-81.56045], smugglers:[28.35352,-81.5617], fantasmic:[28.36121,-81.55831],
+  mk:[28.41909,-81.58143], mkBus:[28.41574,-81.57876], sdmt:[28.42063,-81.58005], pan:[28.42015,-81.582], mansion:[28.42085,-81.5829], jungle:[28.41794,-81.58347], pirates:[28.41772,-81.58493], beak:[28.4181,-81.58435], buzz:[28.41802,-81.57978], space:[28.41915,-81.57725], skipper:[28.41861,-81.58251], castle:[28.4195,-81.58118], tron:[28.42051,-81.57672], fantasy:[28.42063,-81.58085],
+  dhs:[28.3573,-81.56009], rnrc:[28.35964,-81.56152], scifi:[28.3558,-81.55977], tot:[28.36002,-81.55994], tsm:[28.35602,-81.56133], derby:[28.35769,-81.56019], rotr:[28.35429,-81.56048], slinky:[28.35609,-81.5628], rodeo:[28.35705,-81.562], railway:[28.35626,-81.56045], smugglers:[28.35352,-81.5617], sunset:[28.35985,-81.55870],
   epcot:[28.37145,-81.54871], frozen:[28.3708,-81.54623], sse:[28.37529,-81.5494], testtrack:[28.37286,-81.54722], land:[28.3739,-81.55277], soarin:[28.37285,-81.5527], remy:[28.36792,-81.55286], gotg:[28.37552,-81.54695], tutto:[28.36751,-81.54796], america:[28.36835,-81.54938],
   poly:[28.40543,-81.58522], kona:[28.40543,-81.58522], gf:[28.41128,-81.58771]
 };
+const DINE = "https://disneyworld.disney.go.com/dining/";
 
-// type: ll (Multi Pass), sp (Single Pass), din (dining), show, sug (suggested)
+// type: ll (Multi Pass), sp (Single Pass), din (dining), sug (optional idea)
 const DAYS = [
- {id:"fri", date:"Friday, December 18", short:"Fri 12/18", park:"Disney's Animal Kingdom", hours:"8:00 AM – 8:00 PM", early:"Early Entry 7:30 AM", crowd:"Crowds 6/10",
-  alert:"<b>Magic Kingdom has a Christmas party tonight</b> and closes to regular guests at 6 PM. Doesn't affect this plan; just don't plan a park-hop there.",
+ {id:"fri", n:1, date:"Friday, December 18", short:"Fri 12/18", park:"Animal Kingdom", hours:"8:00 AM – 8:00 PM", early:"Early Entry 7:30 AM", crowd:"Crowds 6/10", img:"tree.jpg", imgAlt:"The Tree of Life at Disney's Animal Kingdom",
+  alert:"<b>Magic Kingdom has a Christmas party tonight</b> and closes to regular guests at 6 PM. It doesn't affect this plan; just don't plan a park-hop there.",
   ev:[
-   {t:"7:00", type:"sug", title:"Bus from Riviera to Animal Kingdom", note:"If you're arriving this morning, skip ahead to your first window. Otherwise, catch an early bus for Early Entry.", p:"akBus"},
-   {t:"7:30", type:"sug", title:"Avatar Flight of Passage (standby)", note:"Not in your Lightning Lanes and the park's longest wait. Early Entry is the best shot at a short line.", p:"fop"},
-   {t:"8:45", type:"sug", title:"Kilimanjaro Safaris", note:"Animals are most active in the cool morning.", p:"safari"},
-   {t:"10:00", type:"sug", title:"Discovery Island · Merry Menagerie & holiday tree", note:"Holiday puppets of polar bears, reindeer and penguins, plus Mickey & Minnie in holiday outfits at Adventurers Outpost. Adventure Friends Cavalcade passes by around 11:05.", p:"tol"},
-   {t:"12:15", type:"sug", title:"Lunch · Satu'li Canteen (Mobile Order)", note:"Pandora quick service, right next to your first Lightning Lane.", p:"navi"},
-   {t:"1:30", type:"ll", title:"Na'vi River Journey", win:"Redeem 1:30 – 2:30 PM", note:"Gentle bioluminescent boat ride. Book your next Multi Pass the moment you scan.", p:"navi"},
-   {t:"3:00", type:"ll", title:"Kali River Rapids", win:"Redeem 3:00 – 4:00 PM", note:"You will get wet, possibly soaked. Ponchos on, phones in a zip bag.", p:"kali"},
-   {t:"4:15", type:"sug", title:"Festival of the Lion King or a dry-off break", note:"Indoor, seated, and it lets wet clothes recover before evening chill.", p:"tol"},
-   {t:"5:30", type:"show", title:"Tree of Life Awakenings · Holiday Edition", note:"Projections start after sunset (about 5:30 PM) and repeat every ~10 minutes.", p:"tol"},
-   {t:"5:55", type:"ll", title:"Expedition Everest – Legend of the Forbidden Mountain", win:"Redeem 5:55 – 6:55 PM", note:"Scan in right at 5:55 so you can make the bus home for dinner.", p:"everest"},
-   {t:"6:40", type:"sug", title:"Bus back to the Riviera", note:"Allow 25–35 minutes. Leaving by 6:45 keeps a comfortable cushion.", p:"akBus"},
-   {t:"7:45", type:"din", title:"Topolino's Terrace · Dinner", win:"Reservation 7:45 PM", note:"Rooftop Riviera restaurant. At about 9:15, step onto the terrace. You can often see EPCOT's Luminous fireworks from up there.", p:"topolino"}
+   {t:"7:00 AM", type:"sug", title:"Bus from Riviera to Animal Kingdom", note:"If you're arriving this morning, skip ahead to your first window.", p:"akBus"},
+   {t:"7:30 AM", type:"sug", title:"Avatar Flight of Passage (standby)", note:"Not in your Lightning Lanes. Early Entry is the best shot at a short line.", p:"fop"},
+   {t:"8:45 AM", type:"sug", title:"Kilimanjaro Safaris", note:"Animals are most active in the cool morning.", p:"safari"},
+   {t:"10:00 AM", type:"sug", title:"Discovery Island holiday decor", note:"Holiday puppets of polar bears, reindeer and penguins, plus Mickey and Minnie in holiday outfits at Adventurers Outpost.", p:"tol"},
+   {t:"12:15 PM", type:"sug", title:"Lunch · Satu'li Canteen (Mobile Order)", note:"Pandora quick service, right next to your first Lightning Lane.", p:"navi"},
+   {t:"1:30 PM", type:"ll", title:"Na'vi River Journey", win:"1:30 – 2:30 PM", note:"Gentle bioluminescent boat ride. Book your next Multi Pass the moment you scan.", p:"navi", img:"navi.jpg"},
+   {t:"3:00 PM", type:"ll", title:"Kali River Rapids", win:"3:00 – 4:00 PM", note:"You will get wet, possibly soaked. Ponchos on, phones in a zip bag.", p:"kali", img:"kali.jpg"},
+   {t:"4:15 PM", type:"sug", title:"Dry-off break on Discovery Island", note:"Grab a snack and let wet clothes recover before the evening chill.", p:"tol"},
+   {t:"5:55 PM", type:"ll", title:"Expedition Everest", sub:"Legend of the Forbidden Mountain", win:"5:55 – 6:55 PM", note:"Scan in right at 5:55 so you can make the bus home for dinner.", p:"everest", img:"everest.jpg"},
+   {t:"6:45 PM", type:"sug", title:"Bus back to the Riviera", note:"Allow 25–35 minutes.", p:"akBus"},
+   {t:"7:45 PM", type:"din", title:"Topolino's Terrace", meal:"Dinner", loc:"Disney's Riviera Resort, rooftop", win:"7:45 PM", note:"Rooftop restaurant at your own resort with views across the Skyliner and lake.", p:"topolino", url:DINE+"riviera-resort/topolinos-terrace/", img:"riviera.jpg"}
   ],
-  tips:["Animal Kingdom is the trip's early-rising park. The safari and Flight of Passage are best before 9 AM.","Re-book Multi Pass after every scan. Dinosaur, Safari and Lion King often have afternoon returns.","Keep a dry layer in a backpack for after Kali River Rapids."]},
+  tips:["Animal Kingdom is the trip's early-rising park. The safari and Flight of Passage are best before 9 AM.","Re-book Multi Pass after every scan. Dinosaur and Kilimanjaro Safaris often have afternoon returns.","Keep a dry layer in a backpack for after Kali River Rapids."]},
 
- {id:"sat", date:"Saturday, December 19", short:"Sat 12/19", park:"Magic Kingdom", hours:"8:00 AM – 11:00 PM", early:"Early Entry 7:30 AM", crowd:"Crowds 8/10", hot:true,
-  alert:"<b>Not a party night</b>, so the park stays open until 11 PM with Happily Ever After at 8:00 PM and the Starlight parade at 6:45 and 9:00 PM.",
+ {id:"sat", n:2, date:"Saturday, December 19", short:"Sat 12/19", park:"Magic Kingdom", hours:"8:00 AM – 11:00 PM", early:"Early Entry 7:30 AM", crowd:"Crowds 8/10", hot:true, img:"castle.jpg", imgAlt:"Cinderella Castle decorated for the Christmas season", imgPos:"center 35%",
+  alert:"<b>Not a party night</b>, so Magic Kingdom stays open until 11 PM for everyone, which leaves room for TRON at 9:35.",
   ev:[
-   {t:"6:50", type:"sug", title:"Bus from Riviera to Magic Kingdom", note:"Plan for 30–40 minutes including the walk from the bus loop.", p:"mkBus"},
-   {t:"7:30", type:"sug", title:"Seven Dwarfs Mine Train (Early Entry)", note:"Not in your Lightning Lanes. Head straight back to Fantasyland when the rope drops.", p:"sdmt"},
-   {t:"8:15", type:"sug", title:"Peter Pan's Flight, then Haunted Mansion", note:"Both build long lines by mid-morning.", p:"pan"},
-   {t:"10:00", type:"sug", title:"Jingle Cruise", note:"The Jungle Cruise's holiday version, with the skippers' Christmas jokes.", p:"jungle"},
-   {t:"11:05", type:"ll", title:"Pirates of the Caribbean", win:"Redeem 11:05 AM – 12:05 PM", p:"pirates"},
-   {t:"12:35", type:"ll", title:"Buzz Lightyear's Space Ranger Spin", win:"Redeem 12:35 – 1:35 PM", note:"Ride at 12:35 so you can walk straight to Space Mountain next door.", p:"buzz"},
-   {t:"1:30", type:"ll", title:"Space Mountain", win:"Redeem 1:30 – 2:30 PM", note:"This overlap is fine: the two rides are neighbors in Tomorrowland.", p:"space"},
-   {t:"2:45", type:"din", title:"The Beak and Barrel · Lunch", win:"Reservation 2:45 PM", note:"Pirate tavern beside Pirates of the Caribbean in Adventureland. About a 12-minute walk from Space Mountain.", p:"beak"},
-   {t:"4:00", type:"sug", title:"Free time · keep stacking Lightning Lanes", note:"Big Thunder, Tiana's Bayou Adventure, Haunted Mansion re-ride, or the castle's Frozen Holiday Surprise (check app for times).", p:"castle"},
-   {t:"6:45", type:"show", title:"Disney Starlight: Dream the Night Away (1st show)", note:"Optional. Starts on Main Street and heads toward Frontierland; viewing in Frontierland keeps you close to dinner.", p:"castle"},
-   {t:"7:10", type:"din", title:"Jungle Navigation Co. Skipper Canteen · Dinner", win:"Reservation 7:10 PM", note:"Tell the server you're aiming for the 8 PM fireworks.", p:"skipper"},
-   {t:"8:00", type:"show", title:"Happily Ever After", note:"Walk 3 minutes to the hub in front of the castle. If dinner runs long, the Adventureland bridge has a decent side view.", p:"castle"},
-   {t:"9:00", type:"show", title:"Disney Starlight (2nd show)", note:"This performance starts in Frontierland and ends on Main Street. Watch near the hub, then head to Tomorrowland.", p:"castle"},
-   {t:"9:35", type:"sp", title:"TRON Lightcycle / Run", win:"Redeem 9:35 – 10:35 PM", note:"TRON is best at night. It's about a 10-minute walk from the hub. Lockers are required for loose bags.", p:"tron"},
-   {t:"10:45", type:"sug", title:"Main Street at night, then bus home", note:"Expect long bus lines at park close. Browse the shops for 20 minutes to let them thin out.", p:"mkBus"}
+   {t:"6:50 AM", type:"sug", title:"Bus from Riviera to Magic Kingdom", note:"Plan for 30–40 minutes including the walk from the bus loop.", p:"mkBus"},
+   {t:"7:30 AM", type:"sug", title:"Seven Dwarfs Mine Train (Early Entry)", note:"Not in your Lightning Lanes. Head straight to Fantasyland.", p:"sdmt"},
+   {t:"8:15 AM", type:"sug", title:"Peter Pan's Flight, then Haunted Mansion", note:"Both build long lines by mid-morning.", p:"pan"},
+   {t:"10:00 AM", type:"sug", title:"Jingle Cruise", note:"The Jungle Cruise's holiday version.", p:"jungle"},
+   {t:"11:05 AM", type:"ll", title:"Pirates of the Caribbean", win:"11:05 AM – 12:05 PM", p:"pirates", img:"pirates.jpg"},
+   {t:"12:35 PM", type:"ll", title:"Buzz Lightyear's Space Ranger Spin", win:"12:35 – 1:35 PM", note:"Ride at 12:35 so you can walk straight to Space Mountain next door.", p:"buzz", glyph:"star"},
+   {t:"1:30 PM", type:"ll", title:"Space Mountain", win:"1:30 – 2:30 PM", note:"The overlap with Buzz is fine; the two rides are neighbors in Tomorrowland.", p:"space", glyph:"rocket"},
+   {t:"2:45 PM", type:"din", title:"The Beak and Barrel", meal:"Lunch", loc:"Adventureland, beside Pirates", win:"2:45 PM", note:"Pirate tavern in Adventureland. About a 12-minute walk from Space Mountain.", p:"beak", url:DINE+"magic-kingdom/beak-barrel/"},
+   {t:"4:00 PM", type:"sug", title:"Free time · keep stacking Lightning Lanes", note:"Big Thunder, Tiana's Bayou Adventure or a Haunted Mansion re-ride.", p:"castle"},
+   {t:"7:10 PM", type:"din", title:"Jungle Navigation Co. Skipper Canteen", meal:"Dinner", loc:"Adventureland", win:"7:10 PM", note:"Skipper-run restaurant full of Jungle Cruise jokes. Plenty of time before TRON.", p:"skipper", url:DINE+"magic-kingdom/jungle-navigation-skipper-canteen/"},
+   {t:"8:40 PM", type:"sug", title:"Walk to Tomorrowland", note:"Main Street and the castle are lit up for the holidays; take photos on the way. About 10 minutes to TRON.", p:"castle"},
+   {t:"9:35 PM", type:"sp", title:"TRON Lightcycle / Run", win:"9:35 – 10:35 PM", note:"TRON is best at night. Lockers are required for loose bags.", p:"tron", img:"tron.jpg"},
+   {t:"10:45 PM", type:"sug", title:"Main Street at night, then bus home", note:"Bus lines are long at close. Browse the shops for 20 minutes to let them thin out.", p:"mkBus"}
   ],
   tips:["The app warned of overlapping times between Buzz and Space Mountain. Doing them back-to-back solves it.","Your app screenshot showed something below Space Mountain we couldn't read. If there's another booking, slot it in before the 2:45 lunch.","Magic Kingdom is the busiest park this week. Mobile Order any snack you want."]},
 
- {id:"sun", date:"Sunday, December 20", short:"Sun 12/20", park:"Disney's Hollywood Studios", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM", crowd:"Crowds 9/10", hot:true,
-  alert:"<b>No Jollywood Nights party tonight</b>, so Sunset Seasons Greetings runs for everyone after dark. This is your tightest day. The afternoon order is Tower of Terror → Toy Story Mania → Brown Derby → Rise.",
+ {id:"sun", n:3, date:"Sunday, December 20", short:"Sun 12/20", park:"Hollywood Studios", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM", crowd:"Crowds 9/10", hot:true, img:"tot.jpg", imgAlt:"The Hollywood Tower Hotel, home of Tower of Terror", imgPos:"center 30%",
+  alert:"<b>Your tightest day.</b> The afternoon order is Tower of Terror, then Toy Story Mania, then Brown Derby, then Rise of the Resistance.",
   ev:[
-   {t:"7:50", type:"sug", title:"Skyliner: Riviera → Caribbean Beach → Hollywood Studios", note:"Allow 20–25 minutes with the transfer.", p:"dhsSky"},
-   {t:"8:30", type:"sug", title:"Millennium Falcon: Smugglers Run (Early Entry)", note:"Not in your Lightning Lanes. Then Mickey & Minnie's Runaway Railway.", p:"smugglers"},
-   {t:"9:45", type:"sug", title:"Mickey & Minnie's Runaway Railway", p:"railway"},
-   {t:"11:00", type:"ll", title:"Rock 'n' Roller Coaster Starring The Muppets", win:"Redeem 11:00 AM – 12:00 PM", note:"New in 2026. Through Jan 6 it plays the Electric Mayhem's holiday tracks. 48-inch minimum.", p:"rnrc"},
-   {t:"1:05", type:"din", title:"Sci-Fi Dine-In Theater · Lunch", win:"Reservation 1:05 PM", note:"Eat in a parked convertible watching vintage sci-fi trailers. Milkshakes are the move.", p:"scifi"},
-   {t:"2:30", type:"sug", title:"Frozen Sing-Along or Beauty and the Beast – Live on Stage", note:"The Frozen show adds a holiday finale this season. Good indoor/seated break.", p:"dhs"},
-   {t:"4:30", type:"ll", title:"The Twilight Zone Tower of Terror", win:"Redeem 4:30 – 5:30 PM", note:"Scan in right at 4:30. This one starts the tight run.", p:"tot"},
-   {t:"5:10", type:"ll", title:"Toy Story Mania!", win:"Redeem 5:10 – 6:10 PM", note:"About a 10-minute walk from Sunset Blvd. Aim to scan by 5:20.", p:"tsm"},
-   {t:"6:00", type:"din", title:"The Hollywood Brown Derby · Dinner", win:"Reservation 6:00 PM", note:"About 8 minutes' walk from Toy Story Land. Check in on the app while you're in line for Toy Story Mania.", p:"derby"},
-   {t:"7:15", type:"sp", title:"Star Wars: Rise of the Resistance", win:"Redeem 7:15 – 8:15 PM", note:"About 10 minutes' walk. Scan by 7:45 at the latest; the full experience runs about 20 minutes.", p:"rotr"},
-   {t:"8:30", type:"show", title:"Sunset Seasons Greetings", note:"Holiday projections on the Tower of Terror hotel every few minutes after dark.", p:"tot"},
-   {t:"9:00", type:"show", title:"Wonderful World of Animation", note:"Projection show on the Chinese Theatre at the top of Hollywood Blvd. Some schedules also list a 9:30 Fantasmic!, so check the app.", p:"dhs"}
+   {t:"7:50 AM", type:"sug", title:"Skyliner: Riviera → Caribbean Beach → Hollywood Studios", note:"Allow 20–25 minutes with the transfer.", p:"dhsSky"},
+   {t:"8:30 AM", type:"sug", title:"Millennium Falcon: Smugglers Run (Early Entry)", note:"Not in your Lightning Lanes.", p:"smugglers"},
+   {t:"9:45 AM", type:"sug", title:"Mickey & Minnie's Runaway Railway", p:"railway"},
+   {t:"11:00 AM", type:"ll", title:"Rock 'n' Roller Coaster", sub:"Starring The Muppets", win:"11:00 AM – 12:00 PM", note:"New in 2026, with holiday tracks through Jan 6. 48-inch minimum.", p:"rnrc", glyph:"music"},
+   {t:"1:05 PM", type:"din", title:"Sci-Fi Dine-In Theater Restaurant", meal:"Lunch", loc:"Commissary Lane", win:"1:05 PM", note:"Eat in a parked convertible watching vintage sci-fi trailers. Milkshakes are the move.", p:"scifi", url:DINE+"hollywood-studios/sci-fi-dine-in-theater/"},
+   {t:"2:30 PM", type:"sug", title:"Free time · stack more Lightning Lanes", note:"Alien Swirling Saucers, Star Tours or a snack break on Sunset Blvd.", p:"dhs"},
+   {t:"4:30 PM", type:"ll", title:"The Twilight Zone Tower of Terror", win:"4:30 – 5:30 PM", note:"Scan in right at 4:30. This one starts the tight run.", p:"tot", img:"tot.jpg"},
+   {t:"5:10 PM", type:"ll", title:"Toy Story Mania!", win:"5:10 – 6:10 PM", note:"About a 10-minute walk from Sunset Blvd. Aim to scan by 5:20.", p:"tsm", img:"toyland.jpg"},
+   {t:"6:00 PM", type:"din", title:"The Hollywood Brown Derby", meal:"Dinner", loc:"Hollywood Blvd.", win:"6:00 PM", note:"About 8 minutes' walk from Toy Story Land. Check in on the app while you're in line for Toy Story Mania.", p:"derby", url:DINE+"hollywood-studios/hollywood-brown-derby/"},
+   {t:"7:15 PM", type:"sp", title:"Star Wars: Rise of the Resistance", win:"7:15 – 8:15 PM", note:"About 10 minutes' walk. Scan by 7:45 at the latest; the full experience runs about 20 minutes.", p:"rotr", glyph:"star"},
+   {t:"8:30 PM", type:"sug", title:"Sunset Blvd. holiday decor, then Skyliner home", p:"sunset"}
   ],
-  tips:["The app flags Tower of Terror, Toy Story Mania, Brown Derby and Rise as overlapping. The walking order above fits all four.","If Tower of Terror's line runs long, the 6:10 Toy Story Mania window is your buffer, not dinner.","You're back here Tuesday, so save Slinky Dog for then."]},
+  tips:["The app flags Tower of Terror, Toy Story Mania, Brown Derby and Rise as overlapping. The order above fits all four.","If Tower of Terror's line runs long, the 6:10 Toy Story Mania cutoff is your buffer, not dinner.","You're back here Tuesday, so save Slinky Dog for then."]},
 
- {id:"mon", date:"Monday, December 21", short:"Mon 12/21", park:"EPCOT", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM · Extended Evening 9–11 PM", crowd:"Crowds 9/10", hot:true,
-  alert:"<b>Festival of the Holidays</b> is on. Henry Winkler narrates the Candlelight Processional tonight, right next door to your Italy dinner.",
+ {id:"mon", n:4, date:"Monday, December 21", short:"Mon 12/21", park:"EPCOT", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM · Extended Evening 9–11 PM", crowd:"Crowds 9/10", hot:true, img:"sse.jpg", imgAlt:"Spaceship Earth glowing at night", imgPos:"center 40%",
+  alert:"<b>Festival of the Holidays</b> is on, with Holiday Kitchens food booths around World Showcase. Riviera guests also get Extended Evening Hours until 11 PM.",
   ev:[
-   {t:"8:10", type:"sug", title:"Skyliner: Riviera → EPCOT International Gateway", note:"Direct line, about 10 minutes. You enter between France and the UK.", p:"igSky"},
-   {t:"8:30", type:"sug", title:"Frozen Ever After (Early Entry)", note:"Not in your Lightning Lanes. A 10-minute walk from the International Gateway to Norway.", p:"frozen"},
-   {t:"9:25", type:"ll", title:"Spaceship Earth", win:"Redeem 9:25 – 10:25 AM", p:"sse"},
-   {t:"10:30", type:"sug", title:"Test Track, then Living with the Land", note:"Living with the Land's greenhouses have Christmas lights during the festival.", p:"testtrack"},
-   {t:"11:55", type:"ll", title:"Soarin' Across America", win:"Redeem 11:55 AM – 12:55 PM", note:"New limited-time film for America's 250th, from Hawaii to New York and back to EPCOT.", p:"soarin"},
-   {t:"1:00", type:"sug", title:"Lunch · Holiday Kitchens around World Showcase", note:"Graze the festival booths on the walk to France.", p:"america"},
-   {t:"2:35", type:"ll", title:"Remy's Ratatouille Adventure", win:"Redeem 2:35 – 3:35 PM", p:"remy"},
-   {t:"3:45", type:"sug", title:"World Showcase holiday storytellers", note:"Each country has a holiday storyteller; Olaf's scavenger hunt is an add-on. Grab a hot cocoa.", p:"america"},
-   {t:"5:10", type:"sp", title:"Guardians of the Galaxy: Cosmic Rewind", win:"Redeem 5:10 – 6:10 PM", note:"Holiday songs on board through Jan 6. Ride early in the window; Italy is about a 20-minute walk.", p:"gotg"},
-   {t:"6:25", type:"din", title:"Tutto Italia Ristorante · Dinner", win:"Reservation 6:25 PM", p:"tutto"},
-   {t:"7:40", type:"show", title:"Candlelight Processional · Henry Winkler (8:00 PM show)", note:"America Gardens Theatre is next to Italy. Standby seats are first-come, and lines fill early on peak nights, so head over right after dinner.", p:"america"},
-   {t:"9:15", type:"show", title:"Luminous: The Symphony of Us", note:"Watch from the lagoon rail between Italy and America.", p:"america"},
-   {t:"9:30", type:"sug", title:"Extended Evening Hours (until 11 PM)", note:"Riviera guests qualify. Quieter lines on Soarin' and others. Confirm in the app, then Skyliner home from the International Gateway.", p:"igSky"}
+   {t:"8:10 AM", type:"sug", title:"Skyliner: Riviera → EPCOT International Gateway", note:"Direct line, about 10 minutes. You enter between France and the UK.", p:"igSky"},
+   {t:"8:30 AM", type:"sug", title:"Frozen Ever After (Early Entry)", note:"Not in your Lightning Lanes. About 10 minutes' walk to Norway.", p:"frozen"},
+   {t:"9:25 AM", type:"ll", title:"Spaceship Earth", win:"9:25 – 10:25 AM", p:"sse", img:"sse.jpg"},
+   {t:"10:30 AM", type:"sug", title:"Test Track, then Living with the Land", note:"Living with the Land's greenhouses have Christmas lights during the festival.", p:"testtrack"},
+   {t:"11:55 AM", type:"ll", title:"Soarin' Across America", win:"11:55 AM – 12:55 PM", note:"New film for America's 250th, from Hawaii to New York and back to EPCOT.", p:"soarin", img:"soarin.jpg"},
+   {t:"1:00 PM", type:"sug", title:"Lunch · Holiday Kitchens around World Showcase", note:"Graze the festival booths on the walk to France.", p:"america"},
+   {t:"2:35 PM", type:"ll", title:"Remy's Ratatouille Adventure", win:"2:35 – 3:35 PM", p:"remy", img:"remy.jpg"},
+   {t:"3:45 PM", type:"sug", title:"Hot cocoa and a World Showcase stroll", note:"Every country is decorated for the holidays.", p:"america"},
+   {t:"5:10 PM", type:"sp", title:"Guardians of the Galaxy: Cosmic Rewind", win:"5:10 – 6:10 PM", note:"Holiday songs on board through Jan 6. Ride early in the window; Italy is about a 20-minute walk.", p:"gotg", glyph:"rocket"},
+   {t:"6:25 PM", type:"din", title:"Tutto Italia Ristorante", meal:"Dinner", loc:"Italy Pavilion, World Showcase", win:"6:25 PM", p:"tutto", url:DINE+"epcot/tutto-italia-ristorante/", img:"italy.jpg"},
+   {t:"8:00 PM", type:"sug", title:"Extended Evening Hours (until 11 PM)", note:"Quieter lines on Soarin' and others. Confirm in the app, then Skyliner home from the International Gateway.", p:"igSky"}
   ],
-  tips:["The International Gateway entrance means Remy and France are minutes away, but Spaceship Earth is a 20-minute walk. Plan for it.","Extended Evening Hours are the best time for a second Soarin'.","Candlelight needs patience. If standby is full, the Holiday Kitchens and Luminous still make a great evening."]},
+  tips:["The International Gateway puts Remy and France minutes away, but Spaceship Earth is a 20-minute walk. Plan for it.","Extended Evening Hours are the best time for a second Soarin'.","Holiday Kitchens booths make an easy lunch; pick two or three and share."]},
 
- {id:"tue", date:"Tuesday, December 22", short:"Tue 12/22", park:"Disney's Hollywood Studios", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM", crowd:"Crowds 9/10", hot:true,
+ {id:"tue", n:5, date:"Tuesday, December 22", short:"Tue 12/22", park:"Hollywood Studios", hours:"9:00 AM – 9:00 PM", early:"Early Entry 8:30 AM", crowd:"Crowds 9/10", hot:true, img:"slinky.jpg", imgAlt:"Slinky Dog Dash in Toy Story Land at sunset",
   alert:"<b>Morning-heavy day.</b> Three back-to-back Lightning Lanes before 1 PM leave the afternoon open for a resort break before a 6:50 PM dinner.",
   ev:[
-   {t:"8:00", type:"sug", title:"Skyliner to Hollywood Studios", p:"dhsSky"},
-   {t:"8:30", type:"sug", title:"Early Entry re-ride or catch-up", note:"Rock 'n' Roller Coaster again, or Smugglers Run / Runaway Railway if you missed them Sunday.", p:"rnrc"},
-   {t:"9:55", type:"ll", title:"Slinky Dog Dash", win:"Redeem 9:55 – 10:55 AM", p:"slinky"},
-   {t:"10:55", type:"ll", title:"Toy Story Mania!", win:"Redeem 10:55 – 11:55 AM", note:"Two minutes from Slinky Dog.", p:"tsm"},
-   {t:"11:55", type:"ll", title:"The Twilight Zone Tower of Terror", win:"Redeem 11:55 AM – 12:55 PM", note:"About a 10-minute walk to Sunset Blvd.", p:"tot"},
-   {t:"1:00", type:"sug", title:"Lunch · Woody's Lunch Box or Docking Bay 7 (Mobile Order)", p:"slinky"},
-   {t:"2:00", type:"sug", title:"Resort break at the Riviera", note:"Pool, nap or packing. Skyliner back by about 5:30.", p:"riviera"},
-   {t:"5:45", type:"sug", title:"Alien Swirling Saucers (holiday soundtrack)", note:"Or use any extra Multi Pass you stacked.", p:"rodeo"},
-   {t:"6:50", type:"din", title:"Roundup Rodeo BBQ · Dinner", win:"Reservation 6:50 PM", note:"Family-style, all-you-care-to-enjoy, inside Toy Story Land.", p:"rodeo"},
-   {t:"8:15", type:"show", title:"Sunset Seasons Greetings", note:"Catch the Tower of Terror projections on the way out (no party tonight).", p:"tot"},
-   {t:"9:00", type:"show", title:"Wonderful World of Animation", note:"Fantasmic! is also listed tonight; check the app for a showing after dinner.", p:"dhs"}
+   {t:"8:00 AM", type:"sug", title:"Skyliner to Hollywood Studios", p:"dhsSky"},
+   {t:"8:30 AM", type:"sug", title:"Early Entry re-ride or catch-up", note:"Rock 'n' Roller Coaster again, or Smugglers Run and Runaway Railway if you missed them Sunday.", p:"rnrc"},
+   {t:"9:55 AM", type:"ll", title:"Slinky Dog Dash", win:"9:55 – 10:55 AM", p:"slinky", img:"slinky.jpg"},
+   {t:"10:55 AM", type:"ll", title:"Toy Story Mania!", win:"10:55 – 11:55 AM", note:"Two minutes from Slinky Dog.", p:"tsm", img:"toyland.jpg"},
+   {t:"11:55 AM", type:"ll", title:"The Twilight Zone Tower of Terror", win:"11:55 AM – 12:55 PM", note:"About a 10-minute walk to Sunset Blvd.", p:"tot", img:"tot.jpg"},
+   {t:"1:00 PM", type:"sug", title:"Lunch · Woody's Lunch Box or Docking Bay 7 (Mobile Order)", p:"slinky"},
+   {t:"2:00 PM", type:"sug", title:"Resort break at the Riviera", note:"Pool, nap or packing. Skyliner back by about 5:30.", p:"riviera"},
+   {t:"5:45 PM", type:"sug", title:"Alien Swirling Saucers", note:"Or use any extra Multi Pass you stacked.", p:"rodeo"},
+   {t:"6:50 PM", type:"din", title:"Roundup Rodeo BBQ", meal:"Dinner", loc:"Toy Story Land", win:"6:50 PM", note:"Family-style, all-you-care-to-enjoy, inside Toy Story Land.", p:"rodeo", url:DINE+"hollywood-studios/roundup-rodeo-bbq/", img:"rodeo.jpg"},
+   {t:"8:15 PM", type:"sug", title:"Sunset Blvd. holiday photos, then Skyliner home", p:"sunset"}
   ],
   tips:["The 9:55, 10:55 and 11:55 windows chain neatly. Scan into each right at the start.","After your third scan, book another Multi Pass for the evening (Runaway Railway or Alien Saucers often have returns).","Last full park day. Take photos with the Sunset Blvd. holiday decor."]},
 
- {id:"wed", date:"Wednesday, December 23", short:"Wed 12/23", park:"Breakfast & Departure", hours:"Riviera check-out 11:00 AM", early:"Kona Cafe 8:50 AM", crowd:"Flex day",
+ {id:"wed", n:6, date:"Wednesday, December 23", short:"Wed 12/23", park:"Breakfast & Departure", hours:"Riviera check-out 11:00 AM", early:"Kona Cafe 8:50 AM", crowd:"Flex day", img:"poly.jpg", imgAlt:"Disney's Polynesian Village Resort at sunset",
   alert:"<b>Check out first.</b> Use online check-out in the app and leave bags with Riviera Bell Services before heading to breakfast.",
   ev:[
-   {t:"8:20", type:"sug", title:"Rideshare from the Riviera to the Polynesian", note:"About 15 minutes. Disney transport takes 45+.", p:"riviera"},
-   {t:"8:50", type:"din", title:"Kona Cafe · Breakfast", win:"Reservation 8:50 AM", note:"Order the Tonga Toast. Polynesian Village Resort, second floor.", p:"kona"},
-   {t:"10:15", type:"sug", title:"Resort holiday stroll", note:"Walk the Polynesian's Great Ceremonial House, then take the resort monorail one stop to the Grand Floridian, known for its giant gingerbread display.", p:"gf"},
-   {t:"11:30", type:"sug", title:"Head home (or extend)", note:"Magic Kingdom is open 8 AM–11 PM tonight with no party if anyone has a ticket left. Disney Springs' Christmas Tree Stroll is free.", p:"poly"}
+   {t:"8:20 AM", type:"sug", title:"Rideshare from the Riviera to the Polynesian", note:"About 15 minutes. Disney transport takes 45+.", p:"riviera"},
+   {t:"8:50 AM", type:"din", title:"Kona Cafe", meal:"Breakfast", loc:"Polynesian Village Resort, 2nd floor", win:"8:50 AM", note:"Order the Tonga Toast.", p:"kona", url:DINE+"polynesian-resort/kona-cafe/", img:"poly.jpg"},
+   {t:"10:15 AM", type:"sug", title:"Resort holiday stroll", note:"Walk the Polynesian's Great Ceremonial House, then take the resort monorail one stop to the Grand Floridian for its giant gingerbread display.", p:"gf"},
+   {t:"11:30 AM", type:"sug", title:"Head home (or extend)", note:"Magic Kingdom is open 8 AM–11 PM if anyone has a ticket left. Disney Springs' Christmas Tree Stroll is free.", p:"poly"}
   ],
   tips:["Pick up bags from Bell Services on your way out.","No park reservations are booked today, so the day can bend around travel."]}
 ];
 
-const DOT = {ll:"#173057", sp:"#4b2e83", din:"#b8862b", show:"#a3312b", sug:"#7d8494"};
-const BADGE = {ll:["b-ll","Lightning Lane Multi Pass · Booked"], sp:["b-sp","Lightning Lane Single Pass · Booked"], din:["b-din","Dining · Booked"], show:["b-show","Show"], sug:["b-sug","Suggested"]};
-const cls = {ll:"booked", sp:"booked", din:"dining", show:"show", sug:""};
+const COL = {ll:"var(--ll)", sp:"var(--sp)", din:"var(--din)"};
+const SOFT = {ll:"var(--ll-soft)", sp:"var(--sp-soft)", din:"var(--din-soft)"};
+const HEX = {ll:"#3457d5", sp:"#7a3fe0", din:"#c98a1c", sug:"#9aa0b3"};
+const LABEL = {ll:"Confirmed · Lightning Lane Multi Pass", sp:"Confirmed · Lightning Lane Single Pass", din:"Confirmed · Dining reservation"};
+const I = {
+  check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>',
+  dir:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  dine:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 2v9a2 2 0 0 0 2 2v9M11 2v6a2 2 0 0 1-2 2M7 2v6M17 2c-2 2-2 6 0 8v12"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 20.9l1.6-7L2 9.2l7.1-.6z"/></svg>',
+  rocket:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.1 2.1 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-3.9A12.9 12.9 0 0 1 22 2c0 2.7-.8 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.6-3 2-4c1.6-1.1 5 0 5 0M12 15v5s3-.6 4-2c1.1-1.6 0-5 0-5"/></svg>',
+  music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>'
+};
+const booked = e => e.type!=='sug';
 
-// Nav + glance
-const nav = document.getElementById('daynav');
-const glance = document.getElementById('glance');
+// counts
+let nLL=0,nDin=0; DAYS.forEach(d=>d.ev.forEach(e=>{if(e.type==='ll'||e.type==='sp')nLL++; if(e.type==='din')nDin++;}));
+document.getElementById('f-ll').textContent = nLL+' booked';
+document.getElementById('f-din').textContent = nDin+' booked';
+
+// nav + day cards
+const nav=document.getElementById('daynav'), cards=document.getElementById('daycards');
 DAYS.forEach(d=>{
-  nav.insertAdjacentHTML('beforeend', `<a href="#${d.id}">${d.short}</a>`);
-  const lls = d.ev.filter(e=>e.type==='ll'||e.type==='sp').map(e=>e.title.replace(/ –.*| Starring.*|: Cosmic.*|: Rise.*/,'').replace('The Twilight Zone ','')).join(', ') || '—';
-  const dins = d.ev.filter(e=>e.type==='din').map(e=>`${e.title.split(' · ')[0]} ${e.t}`).join(', ');
-  glance.insertAdjacentHTML('beforeend', `<tr><td><a href="#${d.id}">${d.short}</a></td><td>${d.park}</td><td>${d.hours}</td><td>${lls}</td><td>${dins}</td></tr>`);
+  nav.insertAdjacentHTML('beforeend',`<a href="#${d.id}">${d.short}</a>`);
+  const rows=d.ev.filter(booked).map(e=>`<li style="--c:${COL[e.type]}"><span class="tm">${e.win.split(' – ')[0].replace(/ (AM|PM)$/,'')}<small style="font-weight:600;color:#aab3d4"> ${(e.win.match(/(AM|PM)/)||[''])[0]}</small></span><span class="nm">${e.title}<em>${e.type==='din'?e.meal+' reservation':'Lightning Lane · '+e.win}</em></span></li>`).join('');
+  cards.insertAdjacentHTML('beforeend',`<a class="dc" href="#${d.id}"><div class="dc-img"><img src="img/${d.img}" alt="" loading="lazy" style="object-position:${d.imgPos||'center'}"><div class="dc-head"><small>Day ${d.n} · ${d.short}</small><b>${d.park}</b></div></div><ul>${rows}</ul><div class="hrs"><span>${d.hours}</span><span>${d.crowd}</span></div></a>`);
 });
-nav.insertAdjacentHTML('beforeend', `<a href="#tips">Tips</a>`);
+nav.insertAdjacentHTML('beforeend',`<a href="#tips">Tips</a>`);
 
-// Day sections
-const daysEl = document.getElementById('days');
+// day sections
+const daysEl=document.getElementById('days');
 DAYS.forEach(d=>{
   let n=0;
-  const items = d.ev.map(e=>{ n++; e.n=n; const b=BADGE[e.type];
-    return `<li class="ev ${cls[e.type]}"><div class="t">${e.t}</div><div class="dot">${n}</div><div class="body"><span class="badge ${b[0]}">${b[1]}</span><div class="title">${e.title}</div>${e.win?`<div class="win">${e.win}</div>`:''}${e.note?`<div class="note">${e.note}</div>`:''}</div></li>`;}).join('');
-  daysEl.insertAdjacentHTML('beforeend', `
+  const items=d.ev.map(e=>{ n++; e.n=n;
+    if(!booked(e)) return `<li class="ev sug"><div class="pinno">${n}</div><div class="sg"><div class="tm">${e.t}</div><div class="ttl">${e.title}<small>Optional</small></div>${e.note?`<div class="note">${e.note}</div>`:''}</div></li>`;
+    const thumb = e.img ? `<img src="img/${e.img}" alt="" loading="lazy">` : `<div class="glyph">${I[e.type==='din'?'dine':(e.glyph||'star')]}</div>`;
+    const tcls = e.img?'thumb':'thumb g';
+    const gm = `https://www.google.com/maps/search/?api=1&query=${P[e.p][0]},${P[e.p][1]}`;
+    const links = e.type==='din'
+      ? `<div class="links"><a class="btn" href="${e.url}" target="_blank" rel="noopener">${I.ext} View restaurant</a><a class="btn ghost" href="${gm}" target="_blank" rel="noopener">${I.dir} Directions</a></div>` : '';
+    return `<li class="ev" style="--c:${COL[e.type]};--cs:${SOFT[e.type]}"><div class="pinno">${n}</div>
+      <div class="bk"><div class="${tcls}">${thumb}</div><div class="body">
+        <span class="tag">${I.check} ${LABEL[e.type]}</span>
+        <h4>${e.title}${e.sub?`<span style="display:block;font-size:.8em;font-weight:600;color:var(--muted)">${e.sub}</span>`:''}${e.type==='din'?`<span style="display:block;font-family:var(--body);font-size:.68em;font-weight:600;color:var(--muted);letter-spacing:0;margin-top:3px">${e.meal} · ${e.loc}</span>`:''}</h4>
+        <div class="win">${I.clock} ${e.type==='din'?'Reservation '+e.win:'Return '+e.win}</div>
+        ${e.note?`<div class="note">${e.note}</div>`:''}${links}
+      </div></div></li>`;}).join('');
+  daysEl.insertAdjacentHTML('beforeend',`
   <section class="day" id="${d.id}"><div class="wrap">
-    <div class="day-head"><div><div class="day-date">${d.date}</div><h2 class="park-tag">${d.park}</h2></div>
-      <div class="meta"><span class="chip">${d.hours}</span><span class="chip">${d.early}</span><span class="chip ${d.hot?'hot':''}">${d.crowd}</span></div></div>
+    <div class="banner reveal"><img src="img/${d.img}" alt="${d.imgAlt}" loading="lazy" style="object-position:${d.imgPos||'center'}">
+      <div class="in"><span class="daynum">Day ${d.n}</span><div class="date">${d.date}</div><h2>${d.park}</h2>
+      <div class="chips"><span class="chip">${d.hours}</span><span class="chip">${d.early}</span><span class="chip ${d.hot?'hot':''}">${d.crowd}</span></div></div></div>
     <div class="alert">${d.alert}</div>
-    <div class="day-grid">
-      <ol class="timeline">${items}</ol>
+    <div class="daygrid">
+      <ol class="tl">${items}</ol>
       <div class="side">
         <div id="map-${d.id}" class="map" role="img" aria-label="Map of ${d.date} stops"></div>
-        <div class="legend"><span class="l-ll">Lightning Lane</span><span class="l-din">Dining</span><span class="l-show">Show</span><span>Suggested</span></div>
+        <div class="legend"><span style="--c:var(--ll)">Multi Pass</span><span style="--c:var(--sp)">Single Pass</span><span style="--c:var(--din)">Dining</span><span style="--c:#9aa0b3">Optional</span></div>
         <div class="card tips"><h3>Day tips</h3><ul>${d.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div>
       </div>
     </div>
   </div></section>`);
 });
 
-// Maps
-function pinIcon(color,label){return L.divIcon({className:'',html:`<div class="pin" style="background:${color}"><span>${label}</span></div>`,iconSize:[26,26],iconAnchor:[13,26],popupAnchor:[0,-24]});}
-function baseMap(id){const m=L.map(id,{scrollWheelZoom:false,tap:true});L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(m);return m;}
-const ov = baseMap('map-overview');
-const ovPts=[["Disney's Riviera Resort","riviera","#b8862b","R"],["Polynesian Village (Kona Cafe)","poly","#b8862b","P"],["Magic Kingdom","mk","#173057","MK"],["EPCOT","epcot","#173057","E"],["Hollywood Studios","dhs","#173057","HS"],["Animal Kingdom","ak","#173057","AK"],["Skyliner · Riviera","rivSky","#a3312b","S"],["Skyliner hub · Caribbean Beach","cbSky","#a3312b","S"],["Skyliner · EPCOT Int'l Gateway","igSky","#a3312b","S"],["Skyliner · Hollywood Studios","dhsSky","#a3312b","S"]];
+// maps
+function pinIcon(color,label,sm){const s=sm?22:30;return L.divIcon({className:'',html:`<div class="pin${sm?' sm':''}" style="background:${color}"><span>${label}</span></div>`,iconSize:[s,s],iconAnchor:[s/2,s],popupAnchor:[0,-s]});}
+function baseMap(id){const m=L.map(id,{scrollWheelZoom:false});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(m);return m;}
+const ov=baseMap('map-overview');
+const ovPts=[["Disney's Riviera Resort","riviera","#c98a1c","R"],["Polynesian Village (Kona Cafe)","poly","#c98a1c","P"],["Magic Kingdom","mk","#3457d5","MK"],["EPCOT","epcot","#3457d5","E"],["Hollywood Studios","dhs","#3457d5","HS"],["Animal Kingdom","ak","#3457d5","AK"],["Skyliner · Riviera","rivSky","#c2365b","S"],["Skyliner hub · Caribbean Beach","cbSky","#c2365b","S"],["Skyliner · EPCOT Int'l Gateway","igSky","#c2365b","S"],["Skyliner · Hollywood Studios","dhsSky","#c2365b","S"]];
 const ob=[]; ovPts.forEach(([name,k,c,l])=>{L.marker(P[k],{icon:pinIcon(c,l)}).addTo(ov).bindPopup(`<b>${name}</b>`);ob.push(P[k]);});
 ov.fitBounds(ob,{padding:[24,24]});
-
 const maps={};
 DAYS.forEach(d=>{
   const m=baseMap('map-'+d.id); maps[d.id]=m; const pts=[]; const seen={};
-  d.ev.forEach(e=>{ if(!e.p||!P[e.p]) return; let ll=P[e.p]; const key=ll.join(); if(seen[key]){ seen[key]++; ll=[ll[0]+0.00012*seen[key], ll[1]+0.00012*seen[key]]; } else seen[key]=1;
-    L.marker(ll,{icon:pinIcon(DOT[e.type],e.n)}).addTo(m).bindPopup(`<b>${e.n}. ${e.title}</b><br>${e.t}${e.win?' · '+e.win:''}`); pts.push(ll); });
+  d.ev.forEach(e=>{ if(!e.p||!P[e.p]) return; let ll=P[e.p]; const key=ll.join(); if(seen[key]){seen[key]++; ll=[ll[0]+0.00012*seen[key],ll[1]+0.00012*seen[key]];} else seen[key]=1;
+    L.marker(ll,{icon:pinIcon(HEX[e.type],e.n,!booked(e)),zIndexOffset:booked(e)?1000:0}).addTo(m).bindPopup(`<b>${e.n}. ${e.title}</b><br>${booked(e)?(e.type==='din'?'Reservation ':'Return ')+e.win:e.t}`); pts.push(ll); });
   m.fitBounds(pts,{padding:[28,28],maxZoom:17});
 });
-// re-measure on resize/visibility
 window.addEventListener('load',()=>{ov.invalidateSize();Object.values(maps).forEach(m=>m.invalidateSize());});
 
 // active nav
 const links=[...nav.querySelectorAll('a')];
-const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id)); const a=links.find(a=>a.getAttribute('href')==='#'+en.target.id); if(a){nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}}})},{rootMargin:'-45% 0px -50% 0px'});
+const obs=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+en.target.id));const a=links.find(a=>a.getAttribute('href')==='#'+en.target.id);if(a)nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}})},{rootMargin:'-45% 0px -50% 0px'});
 document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+const rv=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rv.unobserve(en.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>rv.observe(el));
+
+// stars
+const st=document.getElementById('stars'); for(let i=0;i<34;i++){const s=document.createElement('i');s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=(Math.random()*4).toFixed(2)+'s';s.style.animationDuration=(3+Math.random()*3).toFixed(2)+'s';st.appendChild(s);}
 
 // countdown
-(function(){const start=new Date('2026-12-18T00:00:00-05:00'), end=new Date('2026-12-24T00:00:00-05:00'), now=new Date(); const el=document.getElementById('countdown');
- if(now<start){const d=Math.ceil((start-now)/864e5); el.textContent = d===1?'1 day to go':`${d} days to go`;} else if(now<end){el.textContent='Trip in progress. Have a magical day.';} else {el.textContent='Hope it was magical.';}})();
+(function(){const start=new Date('2026-12-18T00:00:00-05:00'),end=new Date('2026-12-24T00:00:00-05:00'),now=new Date(),el=document.getElementById('countdown');
+ if(now<start){const d=Math.ceil((start-now)/864e5);el.textContent=d===1?'1 day to go':`${d} days to go`;}else if(now<end){el.textContent='Trip in progress. Have a magical day.';}else{el.textContent='Hope it was magical.';}})();
+
+// photo credits
+const CR=[["Cinderella Castle with holiday lights","Benjamin D. Esham","CC BY-SA 4.0","Cinderella_Castle_with_holiday_lights.jpg"],["Cinderella Castle During Christmas Season","elisfkc","CC BY 2.0","Cinderella_Castle_During_Christmas_Season.jpg"],["Tree of Life","Jedi94","CC BY-SA 4.0","Tree_of_Life,_Disney's_Animal_Kingdom.jpg"],["Na'vi River Journey","Steve Wise","CC BY-SA 2.0","Na'vi_River_Journey_-_Disney's_Animal_Kingdom_01.jpg"],["Kali River Rapids","Jeremy Thompson","CC BY 2.0","Kali_River_Rapids_2.jpg"],["Expedition Everest","Benjamin D. Esham","CC BY-SA 4.0","Expedition_Everest.jpg"],["Riviera at Night","Eden, Janine and Jim","CC BY 2.0","Riviera_at_Night_(49560224208).jpg"],["Disney Skyliner and EPCOT International Gateway","Jedi94","CC BY-SA 4.0","Disney_Skyliner_and_Epcot_International_Gateway.jpg"],["Pirates of the Caribbean","HarshLight","CC BY 2.0","Pirates_of_the_Caribbean_(43309000551).jpg"],["TRON Lightcycle Run at night","M Town Citizen","CC BY-SA 4.0","Tron_Lightcycle_Power_Run_at_Night.jpg"],["Hollywood Tower Hotel","Benjamin D. Esham","CC BY-SA 4.0","Hollywood_Tower_Hotel.jpg"],["Toy Story Land sign","Jedi94","CC BY-SA 4.0","Toy_Story_Land_sign_WDW.jpg"],["Slinky Dog Dash at sunset","U+1F360","CC BY-SA 4.0","Slinky_Dog_Dash_Sunset.jpg"],["Roundup Rodeo BBQ","Ken Lund","CC BY-SA 2.0","Roundup_Rodeo_BBQ,_Toy_Story_Land,_Disney's_Hollywood_Studios,_Walt_Disney_World,_Bay_Lake,_Orlando,_Florida_-_54410978814.jpg"],["Spaceship Earth at night","Benjamin D. Esham","CC BY-SA 4.0","Spaceship_Earth_at_night.jpg"],["Soarin'","Theme Park Tourist","CC BY 2.0","Soarin'_Epcot_November_2015_(22675865287).jpg"],["Remy's Ratatouille Adventure","Paigeboyd02","CC BY-SA 4.0","Remy's_Ratatouille_Adventure.jpg"],["Italy Pavilion at sunset","U+1F360","CC BY-SA 4.0","Italy_Pavilion_at_sunset.jpg"],["Polynesian Village Resort at Sunset","Lexi Scott","CC BY 2.0","Polynesian_Village_Resort_at_Sunset.jpg"]];
+document.getElementById('credits').innerHTML='<b style="color:#fff">Photo credits</b> (Wikimedia Commons): '+CR.map(c=>`<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(c[3])}">${c[0]}</a> by ${c[1]}, ${c[2]}`).join(' · ');
 </script>
 </body>
 </html>
